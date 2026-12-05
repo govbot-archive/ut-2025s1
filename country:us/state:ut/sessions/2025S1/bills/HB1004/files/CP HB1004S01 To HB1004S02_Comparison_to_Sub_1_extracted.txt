@@ -1,0 +1,1854 @@
+Title: 
+Official Title: 
+Source: versions - Comparison to Sub #1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB1004S02 compared with HB1004S01
+{Omitted text} shows text that was in HB1004S01 but was omitted in HB1004S02
+inserted text shows text that was not in HB1004S01 but was inserted into HB1004S02
+DISCLAIMER: This document is provided to assist you in your comparison of the two bills. Sometimes
+this automated comparison will NOT be completely accurate. Therefore, you need to read the actual bills.
+This automatically generated document could contain inaccuracies caused by: limitations of the compare
+program; bad input data; or other causes.
+1 Election Records Amendments
+2025 FIRST SPECIAL SESSION
+STATE OF UTAH
+Chief Sponsor: Norman K Thurston
+Senate Sponsor:Brady Brammer
+2
+3 LONG TITLE
+4 General Description:
+5 This bill amends provisions related to election records.
+6 Highlighted Provisions:
+7 This bill:
+8 ▸ defines terms;
+9 ▸ establishes retention and disposition requirements for certain election records;
+1 0 ▸ authorizes an election officer to share with certain individuals the record of voters contacted to
+cure a ballot;
+1 2 ▸ establishes and modifies provisions related to who, and the circumstances under which, an
+individual may view the video recordings of the processing of ballots and unattended ballot drop boxes;
+1 5 ▸ modifies the data reporting requirements and deadlines for ballot statistics published on an
+election officer's website during an election;
+1 7 ▸ eliminates certain ballot reconciliation reporting requirements;
+1 8 ▸ classifies certain election records as public records;
+1 9 ▸
+HB1004S01
+
+HB1004S01 compared with HB1004S02
+for the board of canvassers' report that an election officer submits to the board of canvassers after
+an election:
+2 1 specifies certain election-related data that the election officer must include in the report's
+●
+statement of votes cast; and
+2 3 requires the election officer to include in the report certain data from the election results
+●
+database;
+2 5 ▸ establishes a process for an election officer who does not count ballots using automatic tabulating
+equipment to include certain data from the election results database in the board of canvassers' report;
+2 8 ▸ requires an election officer to:
+2 9 publish a notice of the board of canvasser's report as a class A notice;
+●
+3 0 include with the notice a copy of the board of canvasser's report on the Utah Public Notice
+●
+Website and the election officer's jurisdiction's website; and
+3 2 make the board of canvassers' report available to the public in certain electronic file formats;
+●
+3 4 ▸ requires the lieutenant governor to ensure that all voting equipment has the capability of
+generating an election results database;
+3 6 ▸ specifies the data that must be contained in an election results database; and
+3 7 ▸ makes technical and conforming changes.
+38 Money Appropriated in this Bill:
+39 None
+40 Other Special Clauses:
+41 This bill provides a special effective date.
+42 This bill provides retrospective operation.
+44 AMENDS:
+45 10-2a-215 (Effective upon governor's approval), as last amended by Laws of Utah 2023, Chapter
+435 (Effective upon governor's approval), as last amended by Laws of Utah 2023, Chapter 435
+47 20A-1-102 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapters 381, 448 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapters 381, 448
+49 20A-3a-401 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapters 381, 448 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapters 381, 448
+- 2 -
+
+HB1004S01 compared with HB1004S02
+51 20A-3a-401.1 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapter 524 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapter 524
+53 20A-3a-405 (Effective upon governor's approval), as last amended by Laws of Utah 2023,
+Chapter 297 (Effective upon governor's approval), as last amended by Laws of Utah 2023,
+Chapter 297
+55 20A-4-104 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter
+448 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter 448
+57 20A-4-106 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter
+524 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter 524
+59 20A-4-107 (Effective upon governor's approval), as last amended by Laws of Utah 2020, Chapter
+31 (Effective upon governor's approval), as last amended by Laws of Utah 2020, Chapter 31
+61 20A-4-109 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter
+524 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter 524
+63 20A-4-202 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter
+524 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter 524
+65 20A-4-304 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapters 38, 448 and 524 (Effective upon governor's approval), as last amended by Laws of Utah
+2025, Chapters 38, 448 and 524
+67 20A-4-401 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter
+448 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter 448
+69 20A-5-403.5 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapter 448 (Effective upon governor's approval), as last amended by Laws of Utah 2025,
+Chapter 448
+71 20A-5-905 (Effective upon governor's approval), as enacted by Laws of Utah 2022, Chapter
+156 (Effective upon governor's approval), as enacted by Laws of Utah 2022, Chapter 156
+73 67-1a-2 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter
+400 (Effective upon governor's approval), as last amended by Laws of Utah 2025, Chapter 400
+75 ENACTS:
+76 20A-5-802.5 (Effective upon governor's approval), Utah Code Annotated 1953 (Effective upon
+governor's approval), Utah Code Annotated 1953
+- 3 -
+
+HB1004S01 compared with HB1004S02
+77 REPEALS:
+78 20A-4-701 (Effective upon governor's approval) (Applies beginning 08/01/25), as enacted
+by Laws of Utah 2025, Chapter 524 (Effective upon governor's approval) (Applies beginning
+08/01/25), as enacted by Laws of Utah 2025, Chapter 524
+80 20A-4-702 (Effective upon governor's approval) (Applies beginning 08/01/25), as enacted
+by Laws of Utah 2025, Chapter 524 (Effective upon governor's approval) (Applies beginning
+08/01/25), as enacted by Laws of Utah 2025, Chapter 524
+82 20A-4-703 (Effective upon governor's approval) (Applies beginning 08/01/25), as enacted
+by Laws of Utah 2025, Chapter 524 (Effective upon governor's approval) (Applies beginning
+08/01/25), as enacted by Laws of Utah 2025, Chapter 524
+84
+85 Be it enacted by the Legislature of the state of Utah:
+86 Section 1. Section 10-2a-215 is amended to read:
+87 10-2a-215. (Effective upon governor's approval)Election of officers of new municipality --
+Primary and final election dates -- Notice of election -- County clerk duties -- Candidate duties --
+Occupation of office.
+90 (1) For the election of municipal officers, the county legislative body shall:
+91 (a) unless a primary election is prohibited under Subsection 20A-9-404(2), hold a primary election; and
+93 (b) unless the election may be cancelled in accordance with Section 20A-1-206, hold a final election.
+95 (2) Each election described in Subsection (1) shall be held:
+96 (a) consistent with the petition sponsors' determination of the length of each council member's initial
+term; and
+98 (b) for the incorporation of a city:
+99 (i) appropriate to the form of government chosen by the voters at the incorporation election;
+101 (ii) consistent with the voters' decision about whether to elect city council members by district and, if
+applicable, consistent with the boundaries of those districts as determined by the petition sponsors;
+and
+104 (iii) consistent with the sponsors' determination of the number of city council members to be elected.
+106 (3)
+(a) Subject to Subsection (3)(b), and notwithstanding Subsection 20A-1-201.5(2), the primary election
+described in Subsection (1)(a) shall be held at the earliest of the next:
+- 4 -
+
+HB1004S01 compared with HB1004S02
+108 (i) regular primary election described in Subsection 20A-1-201.5(1); or
+109 (ii) municipal primary election described in Section 20A-9-404.
+110 (b) The county shall hold the primary election, if necessary, on the next election date described in
+Subsection (3)(a) that is after the incorporation election conducted under Section 10-2a-210.
+113 (4)
+(a) Subject to Subsection (4)(b), the county shall hold the final election described in Subsection (1)(b):
+115 (i) on the following election date that next follows the date of the incorporation election held under
+Subsection 10-2a-210(1)(a);
+117 (ii) a regular general election described in Section 20A-1-201; or
+118 (iii) a regular municipal general election under Section 20A-1-202.
+119 (b) The county shall hold the final election on the earliest of the next election date that is listed in
+Subsection (4)(a)(i), (ii), or (iii):
+121 (i) that is after a primary election; or
+122 (ii) if there is no primary election, that is at least:
+123 (A) 75 days after the incorporation election under Section 10-2a-210; and
+124 (B) 65 days after the candidate filing period.
+125 (5) The county clerk shall provide notice of an election under this section for the future municipality, as
+a class A notice under Section 63G-30-102, for at least two weeks before the day of the election.
+128 (6) Until the municipality is incorporated, the county clerk:
+129 (a) is the election officer for all purposes related to the election of municipal officers;
+130 (b) may, as necessary, determine appropriate deadlines, procedures, and instructions related to the
+election of municipal officers for a new municipality that are not otherwise contrary to law;
+133 (c) shall require and determine deadlines for municipal office candidates to file campaign financial
+disclosures in accordance with Section 10-3-208; and
+135 (d) shall ensure that the ballot for the election includes each office that is required to be included in the
+election for officers of the newly incorporated municipality, including the term of each office.
+138 (7) An individual who has filed as a candidate for an office described in this section shall comply with:
+140 (a) the campaign finance disclosure requirements described in Section 10-3-208; and
+141 (b) the requirements and deadlines established by the county clerk under this section.
+142 (8) Notwithstanding Section 10-3-201, the officers elected at a final election described in Subsection (4)
+(a) shall take office:
+- 5 -
+
+HB1004S01 compared with HB1004S02
+144 (a) after taking the oath of office; and
+145 (b) at noon on the first Monday following the day on which the election official transmits a certificate
+of nomination or election under the officer's seal to each elected candidate in accordance with
+Subsection [20A-4-304(4)(b)] 20A-4-304(6)(b).
+148 Section 2. Section 20A-1-102 is amended to read:
+149 20A-1-102. (Effective upon governor's approval)Definitions.
+As used in this title:
+151 (1) "Active voter" means a registered voter who has not been classified as an inactive voter by the
+county clerk.
+153 (2) "Automatic tabulating equipment" means apparatus that automatically examines and counts votes
+recorded on ballots and tabulates the results.
+155 (3)
+(a) "Ballot" means the storage medium, including a paper, mechanical, or electronic storage medium,
+that records an individual voter's vote.
+157 (b) "Ballot" does not include a record to tally multiple votes.
+158 (4) "Ballot proposition" means a question, issue, or proposal that is submitted to voters on the ballot for
+their approval or rejection including:
+160 (a) an opinion question specifically authorized by the Legislature;
+161 (b) a constitutional amendment;
+162 (c) an initiative;
+163 (d) a referendum;
+164 (e) a bond proposition;
+165 (f) a judicial retention question;
+166 (g) an incorporation of a city or town; or
+167 (h) any other ballot question specifically authorized by the Legislature.
+168 (5) "Bind," "binding," or "bound" means securing more than one piece of paper together using staples
+or another means in at least three places across the top of the paper in the blank space reserved for
+securing the paper.
+171 (6) "Board of canvassers" means the entities established by Sections 20A-4-301 and 20A-4-306 to
+canvass election returns.
+173
+- 6 -
+
+HB1004S01 compared with HB1004S02
+(7) "Bond election" means an election held for the purpose of approving or rejecting the proposed
+issuance of bonds by a government entity.
+175 (8) "Business day" means a Monday, Tuesday, Wednesday, Thursday, or Friday that is not a holiday.
+177 (9) "Business reply mail envelope" means an envelope that may be mailed free of charge by the sender.
+179 (10) "Calendar day" means any day, regardless of whether the day is a weekend, a holiday, a business
+day, or any other type of day.
+181 (11) "Canvass" means the review of election returns and the official declaration of election results by
+the board of canvassers.
+183 (12) "Canvassing judge" means a poll worker designated to assist in counting ballots at the canvass.
+185 (13) "Contracting election officer" means an election officer who enters into a contract or interlocal
+agreement with a provider election officer.
+187 (14) "Convention" means the political party convention at which party officers and delegates are
+selected.
+189 (15) "Counting center" means one or more locations selected by the election officer in charge of the
+election for the automatic counting of ballots.
+191 (16) "Counting judge" means a poll worker designated to count the ballots during election day.
+193 (17) "Counting room" means a suitable and convenient private place or room for use by the poll
+workers and counting judges to count ballots.
+195 (18) "County officers" means those county officers that are required by law to be elected.
+196 (19) "Date of the election" or "election day" or "day of the election":
+197 (a) means the day that is specified in the calendar year as the day on which the election occurs; and
+199 (b) does not include:
+200 (i) deadlines established for voting by mail, military-overseas voting, or emergency voting; or
+202 (ii) any early voting or early voting period as provided under Chapter 3a, Part 6, Early Voting.
+204 (20) "Elected official" means:
+205 (a) a person elected to an office under Section 20A-1-303 or Chapter 4, Part 6, Municipal Alternate
+Voting Methods Pilot Project;
+207 (b) a person who is considered to be elected to a municipal office in accordance with Subsection
+20A-1-206(1)(c)(ii); or
+209 (c) a person who is considered to be elected to a special district office in accordance with Subsection
+20A-1-206(3)(b)(ii).
+- 7 -
+
+HB1004S01 compared with HB1004S02
+211 (21) "Election" means a regular general election, a municipal general election, a statewide special
+election, a local special election, a regular primary election, a municipal primary election, and a
+special district election.
+214 (22) "Election Assistance Commission" means the commission established by the Help America Vote
+Act of 2002, Pub. L. No. 107-252.
+216 (23) "Election cycle" means the period beginning on the first day on which individuals are eligible to
+file declarations of candidacy and ending when the canvass is completed.
+218 (24) "Election judge" means a poll worker that is assigned to:
+219 (a) preside over other poll workers at a polling place;
+220 (b) act as the presiding election judge; or
+221 (c) serve as a canvassing judge, counting judge, or receiving judge.
+222 (25) "Election material" includes:
+223 (a) the verification documentation described in Subsection 20A-3a-401(9)(b)(iv);
+224 (b) the list of voters contacted to cure a ballot described in Subsection 20A-3a-401(10)(b);
+225 (c) the record of rejected and resolved ballots described in Subsection 20A-3a-401(11)(a);
+226 (d) any chain of custody documentation described in Section 20A-3a-401.1, including:
+227 (i) the count of ballots described in Subsection 20A-3a-401.1(3); and
+228 (ii) the batch log described in Subsection 20A-3a-401.1(5);
+229 (e) the record of signature verification audits described in Subsection 20A-3a-402.5(4);
+230 (f) the affidavit of compliance described in Subsection 20A-3a-404(2);
+231 (g) the physical and electronic log of replicated ballots described in Subsection 20A-4-104(3);
+233 (h) the physical or electronic log of adjudicated ballots described in Section 20A-5-802.5;
+234 (i) the record of voter database access described in Subsection 20A-5-905(2);
+235 (j) the reports on military and overseas voters described in Section 20A-16-202;
+236 (k) scanned copies of return envelopes;
+237 (l) a copy of the final election results database described in Section 20A-5-802.5; and
+238 (m) the materials used in the programming of the automatic tabulating equipment.
+239 [(25)] (26) "Election officer" means:
+240 (a) the lieutenant governor, for all statewide ballots and elections;
+241 (b) the county clerk for:
+242 (i) a county ballot and election; and
+- 8 -
+
+HB1004S01 compared with HB1004S02
+243 (ii) a ballot and election as a provider election officer as provided in Section 20A-5-400.1 or
+20A-5-400.5;
+245 (c) the municipal clerk for:
+246 (i) a municipal ballot and election; and
+247 (ii) a ballot and election as a provider election officer as provided in Section 20A-5-400.1 or
+20A-5-400.5;
+249 (d) the special district clerk or chief executive officer for:
+250 (i) a special district ballot and election; and
+251 (ii) a ballot and election as a provider election officer as provided in Section 20A-5-400.1 or
+20A-5-400.5; or
+253 (e) the business administrator or superintendent of a school district for:
+254 (i) a school district ballot and election; and
+255 (ii) a ballot and election as a provider election officer as provided in Section 20A-5-400.1 or
+20A-5-400.5.
+257 [(26)] (27) "Election official" means any election officer, election judge, or poll worker.
+258 [(27)] (28) "Election results" means:
+259 (a) for an election other than a bond election, the count of votes cast in the election and the election
+returns requested by the board of canvassers; or
+261 (b) for bond elections, the count of those votes cast for and against the bond proposition plus any or all
+of the election returns that the board of canvassers may request.
+263 [(28) "Election returns" includes:]
+264 [(a) the pollbook, the military and overseas absentee voter registration and voting certificates, one of
+the tally sheets, any unprocessed ballots, all counted ballots, all excess ballots, all unused ballots, all
+spoiled ballots, the ballot disposition form, and the total votes cast form; and]
+268 [(b) the record, described in Subsection 20A-3a-401(10)(c), of voters contacted to cure a ballot.]
+270 (29) "Election results database" means the following information generated by voting equipment:
+272 (a) one or more electronic files that contains a digital interpretation of each ballot that is counted in an
+election;
+274 (b) a ballot image; and
+275 (c) other information related to a ballot that is adjudicated under Section 20A-4-105.
+276 (30) "Election returns" means:
+- 9 -
+
+HB1004S01 compared with HB1004S02
+277 (a) the pollbook;
+278 (b) the military and overseas absentee voter registration and voting certificates;
+279 (c) one of the tally sheets;
+280 (d) any unprocessed ballots;
+281 (e) all counted ballots;
+282 (f) all excess ballots;
+283 (g) all unused ballots;
+284 (h) all spoiled ballots;
+285 (i) all ballot disposition forms, including any provisional ballot disposition forms;
+286 (j) the final election results database described in Section 20A-5-802.5;
+287 (k) all return envelopes;
+288 (l) any provisional ballot envelopes; and
+289 (m) the total votes cast form.
+290 [(29)] (31) "Electronic signature" means an electronic sound, symbol, or process attached to or logically
+associated with a record and executed or adopted by a person with the intent to sign the record.
+293 [(30)] (32) "Holiday" means a legal holiday described in Subsections 63G-1-301(1) and (2).
+294 [(31)] (33) "Inactive voter" means a registered voter who is listed as inactive by a county clerk under
+Subsection 20A-2-505(4)(c)(i) or (ii).
+296 [(32)] (34) "Judicial office" means the office filled by any judicial officer.
+297 [(33)] (35) "Judicial officer" means any justice or judge of a court of record or any county court judge.
+299 [(34)] (36) "Local election" means a regular county election, a regular municipal election, a municipal
+primary election, a local special election, a special district election, and a bond election.
+302 [(35)] (37) "Local political subdivision" means a county, a municipality, a special district, or a local
+school district.
+304 [(36)] (38) "Local special election" means a special election called by the governing body of a local
+political subdivision in which all registered voters of the local political subdivision may vote.
+307 [(37)] (39) "Manual ballot" means a paper document produced by an election officer on which an
+individual records an individual's vote by directly placing a mark on the paper document using a pen
+or other marking instrument.
+310 [(38)] (40) "Mechanical ballot" means a record, including a paper record, electronic record, or
+mechanical record, that:
+- 10 -
+
+HB1004S01 compared with HB1004S02
+312 (a) is created via electronic or mechanical means; and
+313 (b) records an individual voter's vote cast via a method other than an individual directly placing a mark,
+using a pen or other marking instrument, to record an individual voter's vote.
+316 [(39)] (41) "Municipal executive" means:
+317 (a) the mayor in the council-mayor form of government defined in Section 10-3b-102; or
+318 (b) the mayor in the council-manager form of government defined in Subsection 10-3b-103(6).
+320 [(40)] (42) "Municipal general election" means the election held in municipalities and, as applicable,
+special districts on the first Tuesday after the first Monday in November of each odd-numbered year
+for the purposes established in Section 20A-1-202.
+323 [(41)] (43) "Municipal legislative body" means the council of the city or town in any form of municipal
+government.
+325 [(42)] (44) "Municipal office" means an elective office in a municipality.
+326 [(43)] (45) "Municipal officers" means those municipal officers that are required by law to be elected.
+328 [(44)] (46) "Municipal primary election" means an election held to nominate candidates for municipal
+office.
+330 [(45)] (47) "Municipality" means a city or town.
+331 [(46)] (48) "Official ballot" means the ballots distributed by the election officer for voters to record
+their votes.
+333 [(47)] (49) "Official endorsement" means the information on the ballot that identifies:
+334 (a) the ballot as an official ballot;
+335 (b) the date of the election; and
+336 (c)
+(i) for a ballot prepared by an election officer other than a county clerk, the facsimile signature required
+by Subsection 20A-6-401(1)(a)(iii); or
+338 (ii) for a ballot prepared by a county clerk, the words required by Subsection 20A-6-301(1)(b)(iii).
+340 [(48)] (50) "Official register" means the official record furnished to election officials by the election
+officer that contains the information required by Section 20A-5-401.
+342 [(49)] (51) "Political party" means an organization of registered voters that has qualified to participate
+in an election by meeting the requirements of Chapter 8, Political Party Formation and Procedures.
+345 [(50)] (52)
+- 11 -
+
+HB1004S01 compared with HB1004S02
+(a) "Poll worker" means a person assigned by an election official to assist with an election, voting, or
+counting votes.
+347 (b) "Poll worker" includes election judges.
+348 (c) "Poll worker" does not include a watcher.
+349 [(51)] (53) "Pollbook" means a record of the names of voters in the order that [they] the voters appear to
+cast votes.
+351 [(52)] (54) "Polling place" means a building where voting is conducted.
+352 [(53)] (55) "Position" means a square, circle, rectangle, or other geometric shape on a ballot in which
+the voter marks the voter's choice.
+354 [(54)] (56) "Presidential Primary Election" means the election established in Chapter 9, Part 8,
+Presidential Primary Election.
+356 [(55)] (57) "Primary convention" means the political party conventions held during the year of the
+regular general election.
+358 [(56)] (58) "Protective counter" means a separate counter, which cannot be reset, that:
+359 (a) is built into a voting machine; and
+360 (b) records the total number of movements of the operating lever.
+361 [(57)] (59) "Provider election officer" means an election officer who enters into a contract or interlocal
+agreement with a contracting election officer to conduct an election for the contracting election
+officer's local political subdivision in accordance with Section 20A-5-400.1.
+365 [(58)] (60) "Provisional ballot" means a ballot voted provisionally by a person:
+366 (a) whose name is not listed on the official register at the polling place;
+367 (b) whose legal right to vote is challenged as provided in this title; or
+368 (c) whose identity was not sufficiently established by a poll worker.
+369 [(59)] (61) "Provisional ballot envelope" means an envelope printed in the form required by Section
+20A-6-105 that is used to identify provisional ballots and to provide information to verify a person's
+legal right to vote.
+372 [(60)] (62)
+(a) "Public figure" means an individual who, due to the individual being considered for, holding, or
+having held a position of prominence in a public or private capacity, or due to the individual's
+celebrity status, has an increased risk to the individual's safety.
+376 (b) "Public figure" does not include an individual:
+- 12 -
+
+HB1004S01 compared with HB1004S02
+377 (i) elected to public office; or
+378 (ii) appointed to fill a vacancy in an elected public office.
+379 [(61)] (63) "Qualify" or "qualified" means to take the oath of office and begin performing the duties of
+the position for which the individual was elected.
+381 [(62)] (64) "Receiving judge" means the poll worker that checks the voter's name in the official register
+at a polling place and provides the voter with a ballot.
+383 [(63)] (65) "Registration form" means a form by which an individual may register to vote under this
+title.
+385 [(64)] (66) "Regular ballot" means a ballot that is not a provisional ballot.
+386 [(65)] (67) "Regular general election" means the election held throughout the state on the first Tuesday
+after the first Monday in November of each even-numbered year for the purposes established in
+Section 20A-1-201.
+389 [(66)] (68) "Regular primary election" means the election, held on the date specified in Section
+20A-1-201.5, to nominate candidates of political parties and candidates for nonpartisan local school
+board positions to advance to the regular general election.
+392 [(67)] (69) "Resident" means a person who resides within a specific voting precinct in Utah.
+393 [(68)] (70) "Return envelope" means the envelope, described in Subsection 20A-3a-202(4), provided to
+a voter with a manual ballot:
+395 (a) into which the voter places the manual ballot after the voter has voted the manual ballot in order to
+preserve the secrecy of the voter's vote; and
+397 (b) that includes the voter affidavit and a place for the voter's signature.
+398 [(69)] (71) "Sample ballot" means a mock ballot similar in form to the official ballot, published as
+provided in Section 20A-5-405.
+400 [(70)] (72) "Special district" means a local government entity under Title 17B, Limited Purpose Local
+Government Entities - Special Districts, and includes a special service district under Title 17D,
+Chapter 1, Special Service District Act.
+403 [(71)] (73) "Special district officers" means those special district board members who are required by
+law to be elected.
+405 [(72)] (74) "Special election" means an election held as authorized by Section 20A-1-203.
+406 [(73)] (75) "Spoiled ballot" means each ballot that:
+407 (a) is spoiled by the voter;
+- 13 -
+
+HB1004S01 compared with HB1004S02
+408 (b) is unable to be voted because it was spoiled by the printer or a poll worker; or
+409 (c) lacks the official endorsement.
+410 [(74)] (76) "Statewide special election" means a special election called by the governor or the
+Legislature in which all registered voters in Utah may vote.
+412 [(75)] (77) "Tabulation system" means a device or system designed for the sole purpose of tabulating
+votes cast by voters at an election.
+414 [(76)] (78) "Ticket" means a list of:
+415 (a) political parties;
+416 (b) candidates for an office; or
+417 (c) ballot propositions.
+418 [(77)] (79) "Transfer case" means the sealed box used to transport voted ballots to the counting center.
+420 [(78)] (80) "Vacancy" means:
+421 (a) except as provided in Subsection [(78)(b)] (80)(b), the absence of an individual to serve in a
+position created by state constitution or state statute, whether that absence occurs because of death,
+disability, disqualification, resignation, or other cause; or
+424 (b) in relation to a candidate for a position created by state constitution or state statute, the removal of a
+candidate due to the candidate's death, resignation, or disqualification.
+427 [(79)] (81) "Valid voter identification" means:
+428 (a) a form of identification that bears the name and photograph of the voter which may include:
+430 (i) a currently valid Utah driver license;
+431 (ii) a currently valid identification card issued under Title 53, Chapter 3, Part 8, Identification Card Act;
+433 (iii) a currently valid identification card that is issued by:
+434 (A) the state; or
+435 (B) a branch, department, or agency of the United States;
+436 (iv) a currently valid Utah permit to carry a concealed weapon;
+437 (v) a currently valid United States passport; or
+438 (vi) a currently valid United States military identification card;
+439 (b) one of the following identification cards, regardless of whether the card includes a photograph of the
+voter:
+441 (i) a valid tribal identification card;
+442 (ii) a Bureau of Indian Affairs card; or
+- 14 -
+
+HB1004S01 compared with HB1004S02
+443 (iii) a tribal treaty card; or
+444 (c) two forms of identification not listed under Subsection [(79)(a)] (81)(a) or (b) but that bear the name
+of the voter and provide evidence that the voter resides in the voting precinct, which may include:
+447 (i) before January 1, 2029, an original or copy of a current utility bill, dated no more than 90 calendar
+days before the date of the election;
+449 (ii) before January 1, 2029, an original or copy of a bank or other financial account statement, dated no
+more than 90 calendar days before the date of the election;
+451 (iii) a certified birth certificate;
+452 (iv) a valid social security card;
+453 (v) an original or copy of a check issued by the state or the federal government, dated no more than 90
+calendar days before the date of the election;
+455 (vi) an original or copy of a paycheck from the voter's employer, dated no more than 90 calendar days
+before the date of the election;
+457 (vii) a currently valid Utah hunting or fishing license;
+458 (viii) certified naturalization documentation;
+459 (ix) a currently valid license issued by an authorized agency of the United States;
+460 (x) a certified copy of court records showing the voter's adoption or name change;
+461 (xi) a valid Medicaid card, Medicare card, or Electronic Benefits Transfer Card;
+462 (xii) a currently valid identification card issued by:
+463 (A) a local government within the state;
+464 (B) an employer for an employee; or
+465 (C) a college, university, technical school, or professional school located within the state; or
+467 (xiii) a current Utah vehicle registration.
+468 [(80)] (82) "Valid write-in candidate" means a candidate who has qualified as a write-in candidate by
+following the procedures and requirements of this title.
+470 [(81)] (83) "Vote by mail" means to vote, using a manual ballot that is mailed to the voter, by:
+472 (a) mailing the ballot to the location designated in the mailing; or
+473 (b) depositing the ballot in a ballot drop box designated by the election officer.
+474 [(82)] (84) "Voter" means an individual who:
+475 (a) meets the requirements for voting in an election;
+476 (b) meets the requirements of election registration;
+- 15 -
+
+HB1004S01 compared with HB1004S02
+477 (c) is registered to vote; and
+478 (d) is listed in the official register[ book].
+479 [(83)] (85) "Voter registration deadline" means the registration deadline provided in Section
+20A-2-102.5.
+481 [(84)] (86) "Voting area" means the area within six feet of the voting booths, voting machines, and
+ballot box.
+483 [(85)] (87) "Voting booth" means:
+484 (a) the space or compartment within a polling place that is provided for the preparation of ballots,
+including the voting enclosure or curtain; or
+486 (b) a voting device that is free standing.
+487 [(86)] (88) "Voting device" means any device provided by an election officer for a voter to vote a
+mechanical ballot.
+489 [(87)] (89) "Voting precinct" means the smallest geographical voting unit, established under Chapter 5,
+Part 3, Duties of the County and Municipal Legislative Bodies.
+491 [(88)] (90) "Watcher" means an individual who complies with the requirements described in Section
+20A-3a-801 to become a watcher for an election.
+493 [(89)] (91) "Write-in ballot" means a ballot containing any write-in votes.
+494 [(90)] (92) "Write-in vote" means a vote cast for an individual, whose name is not printed on the ballot,
+in accordance with the procedures established in this title.
+496 Section 3. Section 20A-3a-401 is amended to read:
+497 20A-3a-401. (Effective upon governor's approval)Custody of voted ballots mailed or
+deposited in a ballot drop box -- Disposition -- Notice -- Disclosures relating to unresolved ballots.
+500 (1) This section governs ballots returned by mail, via a ballot drop box, or by other legal means.
+502 (2) Poll workers shall process return envelopes containing manual ballots that are in the custody of the
+poll workers in accordance with this section.
+504 (3) Poll workers shall examine a return envelope to make the determinations described in Subsection
+(4).
+506 (4) The poll workers shall take the action described in Subsection (5)(a) if the poll workers determine:
+508 (a) for an election held before January 1, 2029:
+509 (i) that the return envelope contains the last four digits of the voter's Utah driver license number, Utah
+state identification card number, or social security number; or
+- 16 -
+
+HB1004S01 compared with HB1004S02
+512 (ii) if the return envelope does not contain the digits described in Subsection (4)(a)(i), that:
+514 (A) in accordance with the rules made under Subsection (13), the signature on the affidavit of the return
+envelope is reasonably consistent with the individual's signature in the voter registration records; or
+517 (B) for an individual who checks the box described in Subsection (7)(d)(v), the signature is verified by
+alternative means;
+519 (b) for an election held on or after January 1, 2029:
+520 (i) that the return envelope contains the last four digits of the voter's Utah driver license number, Utah
+state identification card number, or social security number;
+522 (ii) if the return envelope does not contain the digits described in Subsection (4)(b)(i), that the voter
+included in the return envelope a copy of the identification described in Subsection 20A-3a-204(2)
+(c)(ii); or
+525 (iii) for a voter described in Subsection 20A-3a-301(7), that the voter complied with Subsection
+20A-3a-301(7);
+527 (c) that the affidavit is sufficient;
+528 (d) that the voter is registered to vote in the correct precinct;
+529 (e) that the voter's right to vote the ballot has not been challenged;
+530 (f) that the voter has not already voted in the election; and
+531 (g) for a voter who has not yet provided valid voter identification with the voter's voter registration,
+whether the voter has provided valid voter identification with the return envelope.
+534 (5)
+(a) If the poll workers make all of the findings described in Subsection (4), the poll workers shall:
+536 (i) remove the manual ballot from the return envelope in a manner that does not destroy the
+affidavit on the return envelope;
+538 (ii) ensure that the ballot is not examined in connection with the return envelope; and
+539 (iii) place the ballot with the other ballots to be counted.
+540 (b) If the poll workers do not make all of the findings described in Subsection (4), the poll workers
+shall:
+542 (i) disallow the vote;
+543 (ii) except as provided in Subsection (6), without opening the return envelope, record the ballot as
+"rejected" and state the reason for the rejection; and
+545
+- 17 -
+
+HB1004S01 compared with HB1004S02
+(iii) except as provided in Subsection (6), place the return envelope, unopened, with the other rejected
+return envelopes.
+547 (6) A poll worker may open a return envelope, if necessary, to determine compliance with Subsection
+(4)(b)(ii), (4)(b)(iii), or (4)(g).
+549 (7)
+(a) If the poll workers reject an individual's ballot because the poll workers determine that the return
+envelope does not comply with Subsection (4), the election officer shall:
+552 (i) contact the individual in accordance with Subsection (8); and
+553 (ii) inform the individual:
+554 (A) that the identification information provided on the return envelope is in question;
+556 (B) how the individual may resolve the issue; and
+557 (C) that, in order for the ballot to be counted, the individual is required to deliver to the election officer
+a correctly completed affidavit, provided by the county clerk, that meets the requirements described
+in Subsection (7)(d).
+560 (b) If, under Subsection (4)(a)(ii)(A), the poll workers reject an individual's ballot because the poll
+workers determine, in accordance with rules made under Subsection (13), that the signature on the
+return envelope is not reasonably consistent with the individual's signature in the voter registration
+records, the election officer shall:
+564 (i) contact the individual in accordance with Subsection (8); and
+565 (ii) inform the individual:
+566 (A) that the individual's signature is in question;
+567 (B) how the individual may resolve the issue; and
+568 (C) that, in order for the ballot to be counted, the individual is required to deliver to the election officer
+a correctly completed affidavit, provided by the county clerk, that meets the requirements described
+in Subsection (7)(d).
+571 (c) The election officer shall ensure that the notice described in Subsection (7)(a) or (b) includes:
+573 (i) when communicating the notice by mail, a printed copy of the affidavit described in Subsection (7)
+(d) and a courtesy reply envelope;
+575 (ii) when communicating the notice electronically, a link to a copy of the affidavit described in
+Subsection (7)(d) or information on how to obtain a copy of the affidavit; or
+578
+- 18 -
+
+HB1004S01 compared with HB1004S02
+(iii) when communicating the notice by phone, either during a direct conversation with the voter or in a
+voicemail, arrangements for the voter to receive a copy of the affidavit described in Subsection (7)
+(d), either in person from the clerk's office, by mail, or electronically.
+582 (d) An affidavit described in Subsection (7)(a)(ii)(C) or (7)(b)(ii)(C) shall include:
+583 (i) an attestation that the individual voted the ballot;
+584 (ii) a space for the individual to enter the individual's name, date of birth, and driver license number or
+the last four digits of the individual's social security number;
+586 (iii) a space for the individual to sign the affidavit;
+587 (iv) a statement that, by signing the affidavit, the individual authorizes the lieutenant governor's and
+county clerk's use of the information in the affidavit and the individual's signature on the affidavit
+for voter identification purposes; and
+590 (v) a check box accompanied by language in substantially the following form: "I am a voter with
+a qualifying disability under the Americans with Disabilities Act that impacts my ability to
+sign my name consistently. I can provide appropriate documentation upon request. To discuss
+accommodations, I can be contacted at __________________".
+595 (e) In order for an individual described in Subsection (7)(a) or (b) to have the individual's ballot
+counted, the individual shall deliver the affidavit described in Subsection (7)(d) to the election
+officer.
+598 (f) An election officer who receives a signed affidavit under Subsection (7)(e) shall immediately:
+600 (i) scan the signature on the affidavit electronically and keep the signature on file in the statewide voter
+registration database developed under Section 20A-2-502;
+602 (ii) if the election officer receives the affidavit no later than noon on the last business day before the day
+on which the canvass begins, count the individual's ballot; and
+604 (iii) if the check box described in Subsection (7)(d)(v) is checked, comply with the rules described in
+Subsection (13)(c).
+606 (8)
+(a) The election officer shall, within two business days after the day on which an individual's ballot is
+rejected, notify the individual of the rejection and the reason for the rejection, by phone, mail, email,
+or, if consent is obtained, text message, unless:
+609 (i) the ballot is cured within one business day after the day on which the ballot is rejected; or
+611
+- 19 -
+
+HB1004S01 compared with HB1004S02
+(ii) the ballot is rejected because the ballot is received late or for another reason that cannot be
+cured.
+613 (b) If an individual's ballot is rejected for a reason described in Subsection (8)(a)(ii), the election officer
+shall notify the individual of the rejection and the reason for the rejection by phone, mail, email, or,
+if consent is obtained, text message, within the later of:
+617 (i) 30 calendar days after the day of the rejection; or
+618 (ii) 30 calendar days after the day of the election.
+619 (c) The election officer may, when notifying an individual by phone under this Subsection (8), use auto-
+dial technology.
+621 (9) An election officer may not count the ballot of an individual whom the election officer contacts
+under Subsection (7) or (8) unless, no later than noon on the last business day before the day on
+which the canvass begins, the election officer:
+624 (a) receives a signed affidavit from the individual under Subsection (7); or
+625 (b)
+(i) contacts the individual;
+626 (ii) if the election officer has reason to believe that an individual, other than the voter to whom the
+ballot was sent, signed the ballot affidavit, informs the individual that it is unlawful to sign a ballot
+affidavit for another person, even if the person gives permission;
+630 (iii) verifies the identity of the individual by:
+631 (A) requiring the individual to provide at least two types of personal identifying information for the
+individual; and
+633 (B) comparing the information provided under Subsection (9)(b)(iii)(A) to records relating to the
+individual that are in the possession or control of an election officer; and
+636 (iv) [documenting] documents the verification described in Subsection (9)(b)(iii), by recording:
+638 (A) the name and voter identification number of the individual contacted;
+639 (B) the name of the individual who conducts the verification;
+640 (C) the date and manner of the communication;
+641 (D) the type of personal identifying information provided by the individual;
+642 (E) a description of the records against which the personal identifying information provided by the
+individual is compared and verified; and
+644 (F) other information required by the lieutenant governor.
+- 20 -
+
+HB1004S01 compared with HB1004S02
+645 (10)
+(a) The election officer shall retain and preserve:
+646 [(a)] (i) [retain and preserve ]the return envelopes in [the manner provided by law for the retention
+and preservation of ballots voted at that election;] accordance with Subsection 20A-4-202(2);
+and
+649 [(b)] (ii) [retain and preserve the documentation] the documents described in Subsection (9)(b)(iv)[;
+and] in accordance with Subsection 20A-4-202(3).
+651 [(c)] (b) [if ] If the election officer complies with Subsection [(10)(b) ] (10)(a)(ii) by including the
+documentation in the voter's voter registration record, the election officer shall make, retain,
+and preserve a record of the name and voter identification number of each voter contacted under
+Subsection (9)(b).
+655 (11)
+(a) The election officer shall record the following in the database used [to verify signatures] in the
+verification process:
+657 (i) any initial rejection of a ballot under Subsection (5)(b), within one business day after the day on
+which the election officer rejects the ballot; and
+659 (ii) any resolution of a rejection of a ballot under Subsection (9), within one business day after the
+day on which the ballot rejection is resolved.
+661 (b) An election officer shall include, in the canvass report, a final report of the disposition of all rejected
+and resolved ballots, including, for ballots rejected, the following:
+664 (i) the number of ballots rejected because the voter did not sign the voter's ballot; and
+665 (ii) the number of ballots rejected because the voter's signatures on the ballot, and in records on file, do
+not correspond.
+667 (12) Willful failure to comply with this section constitutes willful neglect of duty under Section
+20A-5-701.
+669 (13) The director of elections within the Office of the Lieutenant Governor shall make rules, in
+accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, to establish:
+672 (a) criteria and processes for use by poll workers in determining if a signature corresponds with the
+signature on file for the voter under Subsection (4)(a)(ii)(A);
+674 (b) training and certification requirements for election officers and employees of election officers
+regarding the criteria and processes described in Subsection (13)(a); and
+- 21 -
+
+HB1004S01 compared with HB1004S02
+676 (c) in compliance with Title II of the Americans with Disabilities Act of 1990, 42 U.S.C. Secs. 12131
+through 12165, an alternative means of verifying the identity of an individual who checks the box
+described in Subsection (7)(d)(v).
+679 (14)
+(a) Upon request, and subject to Subsections (14)(b) and (c), an election officer may disclose the name
+and address of a voter whose ballot has been rejected and not yet resolved with:
+682 (i) a candidate in the election;
+683 (ii) an individual who represents the candidate's campaign;
+684 (iii) the sponsors of an initiative or referendum appearing on the ballot; or
+685 (iv) for a ballot proposition appearing on the ballot, an individual who represents a political issues
+committee, as defined in Section 20A-11-101, if the political issues committee supports or
+opposes the ballot proposition.
+688 [(14)] (b) [Subject to Subsection (15), if, in response to a request, and in accordance with the
+requirements of law, an election officer discloses the name or address of voters whose ballots have
+been rejected and not yet resolved, ] If an election officer discloses the information described in
+Subsection (14)(a), the election officer shall:
+692 [(a)] (i) make the disclosure within two business days after the day on which the request is made;
+694 [(b)] (ii) respond to each request in the order the requests were made; and
+695 [(c)] (iii) make each disclosure in a manner, and within a period of time, that does not reflect favoritism
+to one requestor over another.
+697 [(15)] (c) A disclosure described in this Subsection (14) may not include the name or address of a
+protected individual, as defined in Subsection 20A-2-104(1).
+699 Section 4. Section 20A-3a-401.1 is amended to read:
+700 20A-3a-401.1. Ballot chain of custody.
+701 (1) As used in this section:
+702 (a) "Batch" means a grouping of a specified number of ballots:
+703 (i) that is assembled by poll workers, and given a number to distinguish the grouping from other
+groupings, when the ballots are first received for processing;
+705 (ii) that is kept together in the same grouping, and kept separate from other groupings, throughout ballot
+processing; and
+707 (iii) for which a log is kept to document the chain of custody of the grouping.
+- 22 -
+
+HB1004S01 compared with HB1004S02
+708 (b) "Processed" means an action taken in relation to a batch, a ballot in a batch, or a return envelope that
+a poll worker has not separated from a ballot, as follows:
+710 (i) starting with receiving the ballot;
+711 (ii) each step taken in relation to a ballot as part of conducting an election; and
+712 (iii) ending after the ballots are counted and stored.
+713 (2) An election officer shall preserve the chain of custody of all ballots in accordance with this section.
+715 (3) An election officer shall maintain an accurate, updated count of the number of ballots that the
+election officer:
+717 (a) mails or otherwise provides to a voter;
+718 (b) receives from a voter;
+719 (c) counts;
+720 (d) rejects;
+721 (e) resolves after rejecting; or
+722 (f) does not resolve after rejecting.
+723 (4) Upon receiving ballots cast by voters, the election officer shall ensure that poll workers immediately
+count the number of ballots received and divide the ballots into batches.
+725 (5) The election officer shall ensure that:
+726 (a) ballots in each batch are kept separate from the ballots in other batches;
+727 (b) a ballot is not separated from a batch, except as necessary to the election process;
+728 (c) if a ballot is separated from a batch, the batch log indicates:
+729 (i) the ballot number;
+730 (ii) the date and time of removal;
+731 (iii) the identity of the individual who removes the ballot; and
+732 (iv) the reason the ballot is removed;
+733 (d) poll workers shall keep for each batch a log that includes:
+734 (i) a unique identifying code or number for the batch;
+735 (ii) the number of ballots in the batch;
+736 (iii) the date that the ballots were received; and
+737 (iv) for each occasion that the batches, or any of the ballots in the batches, are handled:
+739 (A) the date and time that the ballots are handled;
+740 (B) a description of what is done with the ballots;
+- 23 -
+
+HB1004S01 compared with HB1004S02
+741 (C) the identity of the poll workers who handle the ballots; and
+742 (D) any other information required by rule under Subsection (9);
+743 (e) an election official who performs a ballot processing function performs the function in the presence
+of at least one other election official;
+745 (f) to the extent reasonably possible, the poll workers who perform a ballot processing function for a
+batch complete performing that function for the entire batch; and
+747 (g) each part of the processing of all ballots is monitored by recorded video, without audio.
+749 (6) An election officer:
+750 (a) shall keep the video recordings described in Subsection (5)(g) until at least the later of:
+752 [(a)] (i) the last day of the calendar year in which the election was held; or
+753 [(b)] (ii) if the election is contested, when the contest is resolved[.] ;
+754 (b) may keep the video recordings described in Subsection (5)(g) indefinitely; and
+755 (c) shall ensure that a camera, a video, or a recording of a video described in Subsection (5)(g) may
+only be accessed by:
+757 (i) the election officer;
+758 (ii) a custodian of the camera, video, or recording;
+759 (iii) the lieutenant governor;
+760 (iv) the legislative auditor general {or the state auditor} , when performing an audit;
+761 (v) a court of competent jurisdiction, by or pursuant to an order of the court; or
+762 (vi) subject to Subsection (7)(b), and except as provided in Subsection (7)(c):
+763 (A) a candidate for an office that appears on a ballot, or an individual representing the candidate's
+campaign;
+765 (B) for a federal, statewide, or multicounty race, the chair of the state political party whose member is a
+candidate described in Subsection (6)(c)(vi)(A);
+767 (C) for a race where the officeholder is selected by voters entirely within one county, the chair of the
+county political party whose member is a candidate described in Subsection (6)(c)(vi)(A); or
+770 (D) the designee of a political party chair described in Subsection (6)(c)(vi)(B) or (C).
+772 (7)
+(a) [A recorded video described in Subsection (5)(g) is a public record.] An individual may not view a
+video recording described in Subsection (5)(g):
+774 (i) unless the individual is an individual described in Subsection (6)(c); and
+- 24 -
+
+HB1004S01 compared with HB1004S02
+775 (ii) the individual views the video to the extent necessary to:
+776 (A) ensure compliance with Subsection (5)(g) or (6)(a); or
+777 (B) investigate a concern relating to the processing of ballots.
+778 (b) If an individual described in Subsection (6)(c)(vi) seeks to view a video recording described in
+Subsection (5)(g), the election officer may require the individual to view the video recording at the
+election officer's office during regular business hours.
+781 (c) An individual described in Subsection (6)(c)(vi) may not view a video recording described in
+Subsection (5)(g) after the time period for contesting the election to which the video recording
+relates ends.
+784 (8) An election officer shall retain and preserve all chain of custody documentation in the manner
+provided under [Section 20A-4-202] Subsection 20A-4-202(3) for the retention and preservation of
+[a ballot voted in an election] election material.
+787 (9) The director of elections within the Office of the Lieutenant Governor may make rules, in
+accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, establishing specific
+requirements and procedures for an election officer or poll worker to:
+791 (a) fulfill the chain of custody requirements described in this section; and
+792 (b) perform the signature verification audits described in Section 20A-3a-402.5[; and] .
+793 [(c) comply with the reconciliation requirements described in Subsection 20A-4-304(2)(h).]
+795 Section 5. Section 20A-3a-405 is amended to read:
+796 20A-3a-405. (Effective upon governor's approval)Ballot statistics.
+797 (1) Except as provided in Subsection [(5)(a)] (3), an election officer shall post and update the data
+described in Subsection (2) on the election officer's website, on the following days, after the election
+officer finishes processing ballots on that day:
+800 (a) [the day on which the election officer begins mailing ballots] the day after the day of the election;
+802 (b) each Monday, Wednesday, and Friday after the day described in Subsection (1)(a), until the final
+posting described in Subsection (1)(c); and
+804 (c) the [Wednesday after the day of the election] last day of the election canvass.
+805 (2) The data that an election officer is required to post under Subsection (1) includes:
+806 (a) the total number of active registered voters as of the Friday before the election;
+807 (b) an estimate of the total number of ballots received by the election officer; and
+808 (c) of the number described in Subsection (2)(b), a subtotal for each of the following:
+- 25 -
+
+HB1004S01 compared with HB1004S02
+809 (i) the number of ballots counted;
+810 (ii) the number of ballots that have not been counted;
+811 (iii) the number of ballots the election officer rejected that are curable but have not yet been cured; and
+813 (iv) the number of ballots the election officer rejected because the ballots could not legally be cured.
+815 (3) An election officer is not required to post the data described in Subsection (2) on a day described
+in Subsection (1)(b) if the most recent data posted by the election officer on a day described in
+Subsection (1)(b) has not changed.
+818 [(2) The data that an election officer is required to post under Subsection (1) includes:]
+819 [(a) the number of ballots in the county clerk's possession; and]
+820 [(b) of the number of ballots described in Subsection (2)(a):]
+821 [(i) the number of ballots that have not yet begun processing;]
+822 [(ii) the number of ballots in process; and]
+823 [(iii) the number of ballots processed.]
+824 [(3) Except as provided in Subsection (5)(b), an election officer shall post and update the data described
+in Subsection (4) on the election officer's website on the following days:]
+826 [(a) the Friday after the day of the election;]
+827 [(b) each Monday, Wednesday, and Friday after the day described in Subsection (3)(a), until the final
+posting described in Subsection (3)(c); and]
+829 [(c) on the last day of the canvass.]
+830 [(4) The data that an election officer is required to post under Subsection (3) includes:]
+831 [(a) a best estimate of the number of ballots received, to date, by the election officer;]
+832 [(b) the number of ballots in possession of the election officer that have been rejected and are not yet
+cured;]
+834 [(c) the number of provisional ballots in the possession of the election officer that have not been
+processed;]
+836 [(d) the number of ballots that need to be adjudicated, but have not yet been adjudicated;]
+837 [(e) the number of ballots awaiting replication; and]
+838 [(f) the number of ballots that have been replicated.]
+839 [(5)
+(a) An election officer is not required to update the data described in Subsection (2) on a Monday if the
+election officer does not process any ballots the preceding Saturday or Sunday.]
+- 26 -
+
+HB1004S01 compared with HB1004S02
+842 [(b) An election officer is not required to update the data described in Subsection (4) on a Monday if the
+election officer does not process any ballots the preceding Saturday or Sunday.]
+845 Section 6. Section 20A-4-104 is amended to read:
+846 20A-4-104. (Effective upon governor's approval)Counting ballots electronically -- Notice of
+testing tabulating equipment.
+848 (1)
+(a) Before beginning to count ballots using automatic tabulating equipment, the election officer shall
+test the automatic tabulating equipment to ensure that it will accurately count the votes cast for all
+offices and all measures.
+851 (b) The election officer shall provide public notice of the time and place of the test by publishing the
+notice, as a class A notice under Section 63G-30-102, for the county, municipality, or jurisdiction
+where the equipment is used, for at least 10 calendar days before the day of the test.
+855 (c) The election officer shall conduct the test by processing a preaudited group of ballots.
+856 (d) The election officer shall ensure that:
+857 (i) a predetermined number of valid votes for each candidate and measure are recorded on the ballots;
+859 (ii) for each office, one or more ballots have votes in excess of the number allowed by law in order to
+test the ability of the automatic tabulating equipment to reject those votes; and
+862 (iii) a different number of valid votes are assigned to each candidate for an office, and for and against
+each measure.
+864 (e) If any error is detected, the election officer shall determine the cause of the error and correct it.
+866 (f) The election officer shall ensure that:
+867 (i) the automatic tabulating equipment produces an errorless count before beginning the actual counting;
+and
+869 (ii) before the election returns are approved as official , the automatic tabulating equipment passes a
+post election audit conducted in accordance with the rules described in Subsection 20A-1-108(1).
+872 (2)
+(a) The election officer or the election officer's designee shall supervise and direct all proceedings at the
+counting center.
+874 (b)
+(i) Proceedings at the counting center are public and may be observed by interested persons.
+876 (ii) Only those persons authorized to participate in the count may touch any ballot or return.
+- 27 -
+
+HB1004S01 compared with HB1004S02
+878 (c) The election officer shall deputize and administer an oath or affirmation to all persons who are
+engaged in processing and counting the ballots that they will faithfully perform their assigned
+duties.
+881 (3)
+(a) If any ballot is damaged or defective so that it cannot properly be counted by the automatic
+tabulating equipment, the election officer shall[ ] ensure that two counting judges jointly:
+884 (i) make a true replication of the ballot with an identifying serial number;
+885 (ii) substitute the replicated ballot for the damaged or defective ballot;
+886 (iii) label the replicated ballot "replicated"; and
+887 (iv) record the replicated ballot's serial number on the damaged or defective ballot.
+888 (b) The lieutenant governor shall provide to each election officer a standard form on which the election
+officer shall maintain a log of all replicated ballots, that includes, for each ballot:
+891 (i) the serial number described in Subsection (3)(a);
+892 (ii) the identification of the individuals who replicated the ballot;
+893 (iii) the reason for the replication; and
+894 (iv) any other information required by the lieutenant governor.
+895 (c) An election officer shall:
+896 (i) maintain the log described in Subsection (3)(b) in a complete and legible manner, as ballots are
+replicated;
+898 (ii) at the end of each day during which one or more ballots are replicated, make an electronic copy of
+the log; and
+900 (iii) [keep] retain and preserve each electronic copy made under Subsection (3)(c)(ii) [for at least 22
+months] in accordance with Subsection 20A-2-202(3).
+902 (4) The election officer may:
+903 (a) conduct an unofficial count before conducting the official count in order to provide early unofficial
+returns to the public;
+905 (b) release unofficial returns from time to time after the polls close; and
+906 (c) report the progress of the count for each candidate during the actual counting of ballots.
+908 (5) Beginning on the day after the date of the election, if an election officer releases early unofficial
+returns or reports the progress of the count for each candidate under Subsection (4), the election
+- 28 -
+
+HB1004S01 compared with HB1004S02
+officer shall, with each release or report, disclose an estimate of the total number of voted ballots in
+the election officer's custody that have not yet been counted.
+913 (6) The election officer shall review and evaluate the provisional ballot envelopes and prepare any valid
+provisional ballots for counting as provided in Section 20A-4-107.
+915 (7)
+(a) The election officer or the election officer's designee shall:
+916 (i) separate, count, and tabulate any ballots containing valid write-in votes; and
+917 (ii) complete the standard form provided by the clerk for recording valid write-in votes.
+919 (b) In counting the write-in votes, if, by casting a valid write-in vote, a voter has cast more votes for an
+office than that voter is entitled to vote for that office, the poll workers shall count the valid write-in
+vote as being the obvious intent of the voter.
+922 (8)
+(a) The election officer shall certify the return printed by the automatic tabulating equipment, to which
+have been added write-in and absentee votes, as the official return of each voting precinct.
+925 (b) Upon completion of the count, the election officer shall make official returns open to the public.
+927 (9) If for any reason it becomes impracticable to count all or a part of the ballots with tabulating
+equipment, the election officer may direct that they be counted manually according to the
+procedures and requirements of this part.
+930 (10) After the count is completed, the election officer shall seal and retain the programs, test materials,
+and ballots as provided in [Section 20A-4-202] Subsection 20A-4-202(2).
+932 Section 7. Section 20A-4-106 is amended to read:
+933 20A-4-106. (Effective upon governor's approval)Manual ballots -- Sealing.
+934 (1) After the official canvas of an election, the election officer shall store all election returns in
+containers that identify the containers' contents.
+936 (2) After the ballots are stored under Subsection (1), the ballots may not be examined by anyone, except
+as follows:
+938 (a) when examined during a recount conducted under the authority of Section 20A-4-401 or Part 6,
+Municipal Alternate Voting Methods Pilot Project;
+940 (b) an auditor conducting an audit described in Section 36-12-15.2 may examine the ballots:
+942 (i) if the audit uncovers evidence that raises a substantial doubt regarding the accuracy of the results of
+an election, the auditor may examine the ballots until the later of:
+- 29 -
+
+HB1004S01 compared with HB1004S02
+945 (A) the end of the calendar year in which the election was held; or
+946 (B) if the election is contested, when the contest is resolved; or
+947 (ii) at any time via a subpoena or other legal process; or
+948 (c) the lieutenant governor may examine the ballots:
+949 (i) until the later of:
+950 (A) the last day of the calendar year in which the election was held; or
+951 (B) if the election is contested, when the contest is resolved; or
+952 (ii) at any time via a subpoena or other legal process.
+953 [(3) Nothing in this section prohibits a county clerk, an auditor, or the lieutenant governor from
+accessing and examining the electronic copy of ballots or election returns in accordance with Part 7,
+Electronic Copy of Election Material - Access and Examination.]
+956 Section 8. Section 20A-4-107 is amended to read:
+957 20A-4-107. (Effective upon governor's approval)Review and disposition of provisional
+ballot envelopes.
+959 (1) As used in this section, an individual is "legally entitled to vote" if:
+960 (a) the individual:
+961 (i) is registered to vote in the state;
+962 (ii) votes the ballot for the voting precinct in which the individual resides; and
+963 (iii) provides valid voter identification to the poll worker;
+964 (b) the individual:
+965 (i) is registered to vote in the state;
+966 (ii)
+(A) provided valid voter identification to the poll worker; or
+967 (B) either failed to provide valid voter identification or the documents provided as valid voter
+identification were inadequate and the poll worker recorded that fact in the official register but the
+county clerk verifies the individual's identity and residence through some other means; and
+971 (iii) did not vote in the individual's precinct of residence, but the ballot that the individual voted was
+from the individual's county of residence and includes one or more candidates or ballot propositions
+on the ballot voted in the individual's precinct of residence; or
+975 (c) the individual:
+976 (i) is registered to vote in the state;
+- 30 -
+
+HB1004S01 compared with HB1004S02
+977 (ii) either failed to provide valid voter identification or the documents provided as valid voter
+identification were inadequate and the poll worker recorded that fact in the official register; and
+980 (iii)
+(A) the county clerk verifies the individual's identity and residence through some other means as
+reliable as photo identification; or
+982 (B) the individual provides valid voter identification to the county clerk or an election officer who
+is administering the election by the close of normal office hours on Monday after the date of the
+election.
+985 (2)
+(a) Upon receipt of a provisional ballot form, the election officer shall review the affirmation on the
+provisional ballot form and determine if the individual signing the affirmation is:
+988 (i) registered to vote in this state; and
+989 (ii) legally entitled to vote:
+990 (A) the ballot that the individual voted; or
+991 (B) if the ballot is from the individual's county of residence, for at least one ballot proposition or
+candidate on the ballot that the individual voted.
+993 (b) Except as provided in Section 20A-2-207, if the election officer determines that the individual is not
+registered to vote in this state or is not legally entitled to vote in the county or for any of the ballot
+propositions or candidates on the ballot that the individual voted, the election officer shall retain the
+ballot form, uncounted, for the period specified in [Section 20A-4-202] Subsection 20A-4-202(2)
+unless ordered by a court to produce or count it.
+999 (c) If the election officer determines that the individual is registered to vote in this state and is legally
+entitled to vote in the county and for at least one of the ballot propositions or candidates on the
+ballot that the individual voted, the election officer shall place the provisional ballot with the regular
+ballots to be counted with those ballots at the canvass.
+1004 (d) The election officer may not count, or allow to be counted a provisional ballot unless the
+individual's identity and residence is established by a preponderance of the evidence.
+1007 (3) If the election officer determines that the individual is registered to vote in this state, or if the voter
+registers to vote in accordance with Section 20A-2-207, the election officer shall ensure that the
+voter registration records are updated to reflect the information provided on the provisional ballot
+form.
+- 31 -
+
+HB1004S01 compared with HB1004S02
+1011 (4) Except as provided in Section 20A-2-207, if the election officer determines that the individual is not
+registered to vote in this state and the information on the provisional ballot form is complete, the
+election officer shall:
+1014 (a) consider the provisional ballot form a voter registration form for the individual's county of
+residence; and
+1016 (b)
+(i) register the individual if the individual's county of residence is within the county; or
+1018 (ii) forward the voter registration form to the election officer of the individual's county of residence,
+which election officer shall register the individual.
+1020 (5) Notwithstanding any provision of this section, the election officer shall place a provisional ballot
+with the regular ballots to be counted with those ballots at the canvass, if:
+1023 (a)
+(i) the election officer determines, in accordance with the provisions of this section, that the sole reason
+a provisional ballot may not otherwise be counted is because the voter registration was filed less
+than 11 days before the election;
+1026 (ii) 11 or more days before the election, the individual who cast the provisional ballot:
+1027 (A) completed and signed the voter registration; and
+1028 (B) provided the voter registration to another person to file;
+1029 (iii) the late filing was made due to the individual described in Subsection (5)(a)(ii)(B) filing the voter
+registration late; and
+1031 (iv) the election officer receives the voter registration before 5 p.m. no later than one day before the day
+of the election; or
+1033 (b) the provisional ballot is cast on or before election day and is not otherwise prohibited from being
+counted under the provisions of this chapter.
+1035 Section 9. Section 20A-4-109 is amended to read:
+1036 20A-4-109. (Effective upon governor's approval)Ballot reconciliation -- Rulemaking
+authority.
+1038 (1) In accordance with this section and rules made under Subsection (2), an election officer whose
+office processes ballots shall:
+1040 (a) conduct ballot reconciliations:
+1041 (i) at the end of each day on which ballots are tabulated; or
+- 32 -
+
+HB1004S01 compared with HB1004S02
+1042 (ii) if ballot tabulation of a grouping of ballots continues past midnight, as soon as the office finishes
+tabulating those ballots;
+1044 (b) conduct a final ballot reconciliation when an election officer concludes processing all ballots;
+1046 (c) document each ballot reconciliation;
+1047 (d) publicly release the results of each ballot reconciliation; and
+1048 (e) in conducting ballot reconciliations:
+1049 (i) ensure that the sum of the number of uncounted verified ballots and the number of ballots tabulated
+is equal to the number of voters given credit for voting; or
+1051 (ii) if the sum described in Subsection (1)(e)(i) is not equal to the number of voters given credit for
+voting, account for and explain the differences in the numbers.
+1053 (2) [Subject to Subsection (3), the] The director of elections within the Office of the Lieutenant
+Governor may make rules, in accordance with Title 63G, Chapter 3, Utah Administrative
+Rulemaking Act, establishing procedures and requirements for conducting, documenting, and
+publishing a ballot reconciliation.
+1057 [(3) An election officer shall ensure that a published ballot reconciliation includes data describing:]
+1059 [(a) the total number of ballots:]
+1060 [(i) that the election officer issued to voters; and]
+1061 [(ii) that the voters returned to the election officer;]
+1062 [(b) of the number described in Subsection (3)(a)(i), a subtotal of the number of ballots that the election
+officer issued to voters:]
+1064 [(i) by mail;]
+1065 [(ii) electronically;]
+1066 [(iii) at a polling place; and]
+1067 [(iv) in person at the office of the election officer; and]
+1068 [(c) of the number described in Subsection (3)(a)(ii), a subtotal of the number of ballots that the voters
+returned to the election officer:]
+1070 [(i) by mail;]
+1071 [(ii) electronically;]
+1072 [(iii) at a polling place;]
+1073 [(iv) at a ballot drop box; and]
+1074 [(v) in person at the office of the election officer.]
+- 33 -
+
+HB1004S01 compared with HB1004S02
+1075 Section 10. Section 20A-4-202 is amended to read:
+1076 20A-4-202. Election returns and election material -- Retention and disposition requirements
+-- Public records.
+1078 (1) Upon receipt of the ballots and election returns from the poll workers, the election officer shall:
+1080 (a) ensure that the poll workers have provided all of the ballots and election returns;
+1081 (b) inspect the ballots and election returns to ensure that they are sealed;
+1082 (c) for manual ballots, deposit and lock the ballots and election returns in a safe and secure place;
+1084 (d) for mechanical ballots:
+1085 (i) count the ballots; and
+1086 (ii) deposit and lock the ballots and election returns in a safe and secure place; and
+1087 (e) for bond elections, provide a copy of the election results to the board of canvassers of the local
+political subdivision that called the bond election.
+1089 (2) Each election officer shall:
+1090 (a) before 5 p.m. on the day after the date of the election, determine the number of provisional ballots
+cast within the election officer's jurisdiction and make that number available to the public;
+1093 (b) preserve ballots for 22 months after the date of the election or until the time has expired during
+which the ballots could be used in an election contest;
+1095 (c) preserve all other official election returns for at least 22 months after the date of the election; and
+1097 (d) after [that time] the time period described in Subsection (2)(c), destroy the ballots and election
+returns without [opening or examining them] examining the ballots and election returns.
+1100 (3)
+(a) The election officer shall[ package and retain]:
+1101 [(i) the election database;]
+1102 [(ii) the cast vote record; and]
+1103 [(iii) the materials used in the programming of the automatic tabulating equipment.]
+1104 (i) package and retain all election material; and
+1105 (ii) store the election material in a secure location that is physically separate from the location
+where the election officer stores ballots and election returns.
+1107 (b) The election officer:
+1108 (i) may not alter or make changes to the election material;
+1109 (ii) may make a working copy of the election material;
+- 34 -
+
+HB1004S01 compared with HB1004S02
+1110 (iii) may alter or make changes to the working copy of election material;
+1111 (iv) shall preserve the election material, and any working copy of the election material, for at least 22
+months after the date of the election; and
+1113 (v) after the time period described in Subsection (3)(b)(iv), may dispose of or retain the election
+material and any working copy of the election material.
+1115 (c) An election officer:
+1116 (i) may not release to a member of the public:
+1117 (A) the copy of the final election results database; or
+1118 (B) a working copy of the copy of the final election results database;
+1119 (ii) may issue a public report based on information derived from the election material if the report does
+not contain any information that directly identifies a voter who cast a ballot;
+1122 (iii) may only access the election material, or a working copy of the election material, at the election
+officer's office; and
+1124 (iv) may not remove the election material, or a working copy of the election material, from the the
+election officer's office.
+1126 [(b) The election officer:]
+1127 [(i) may access the materials described in Subsection (3)(a)(iii);]
+1128 [(ii) may make a copy of the materials described in Subsection (3)(a)(iii);]
+1129 [(iii) may not alter or make changes to the materials described in Subsection (3)(a)(iii);]
+1130 [(iv) may make changes to the copied materials described in Subsection (3)(b)(ii);]
+1131 [(v) shall retain and preserve the materials described in Subsection (3)(a)(iii), and the copied materials
+described in Subsection (3)(b)(ii), for at least 22 months after the date of the election; and]
+1134 [(vi) after the date described in Subsection (3)(b)(v), may dispose of or retain the materials described in
+Subsection (3)(a)(iii), or the copied materials described in Subsection (3)(b)(ii).]
+1137 (4)
+(a) If an [election contest is begun] election is contested within 12 months after the date of [an] the
+election, the election officer shall, except as provided in Subsection (4)(c):
+1140 (i) keep the ballots and election returns unopened and unaltered until the contest is complete; or
+1142 (ii) surrender the ballots and election returns to the custody of the court having jurisdiction of the
+contest when ordered or subpoenaed to do so by that court.
+1144
+- 35 -
+
+HB1004S01 compared with HB1004S02
+(b) Except as provided in Subsection (4)(c), when all election contests arising from an election are
+complete, the election officer shall either:
+1146 (i) retain the ballots and election returns until the time for preserving them under this section has run; or
+1148 (ii) destroy the ballots and election returns remaining in the election officer's custody without [opening
+or examining them] examining the ballots and election returns if the time for preserving them under
+this section has run.
+1151 (c)
+(i) An auditor conducting an audit described in Section 36-12-15.2 may examine the ballots and
+election returns described in this Subsection (4).
+1153 (ii) The lieutenant governor may examine the ballots and election returns described in this Subsection
+(4).
+1155 (5)
+[(a)] Notwithstanding the provisions of this section, the legislative auditor general{ or the state
+auditor}:
+1157 [(i)] (a) may make and keep a copy of ballots or election returns as part of {[a legislative audit{]}
+an audit}; and
+1159 [(ii)] (b) may not examine, make a copy, or keep a copy of a ballot in a manner that identifies the
+ballot with the voter who casts the ballot.
+1161 [(b)] (6) [A copy described in Subsection (5)(a)] Each of the following is not a record, and is not subject
+to disclosure, under Title 63G, Chapter 2, Government Records Access and Management Act[.] :
+1164 (a) all ballots and election returns;
+1165 (b) all election material;
+1166 (c) any working copy of election material that the election officer makes under Subsection (3)(b)(ii);
+and
+1168 (d) a copy described in Subsection (5)(a).
+1169 (7) Each of the following is a public record under Title 63G, Chapter 2, Government Records Access
+and Management Act:
+1171 (a) the final report of the disposition of all rejected and resolved ballots described in Subsection
+20A-3a-401(11)(b);
+1173 (b) the results and tally of all ballots that have been counted described in Subsection 20A-3a-402(2);
+1175 (c) each posting of ballot statistics described in Section 20A-3a-405; and
+- 36 -
+
+HB1004S01 compared with HB1004S02
+1176 (d) any early unofficial returns or reports described in Subsection 20A-4-104(4).
+1177 (8) The retention and disposition requirements described in this section for ballots, election returns, and
+election material:
+1179 (a) supersede the retention and disposition requirements for ballots, election returns, and election
+material that were in effect before the effective date of this bill; and
+1181 (b) apply to ballots, election returns, and election material created before, on, or after the effective date
+of this bill.
+1183 (9) The retention and disposition requirements described in this section do not require the creation of a
+record that an election officer is not otherwise required to create.
+1184 Section 11. Section 20A-4-304 is amended to read:
+1185 20A-4-304. Declaration of results -- Canvassers' report.
+1188 (1)
+1189 (a) Except as provided in Part 6, Municipal Alternate Voting Methods Pilot Project, a board of
+canvassers shall declare "elected" or "nominated" those persons who:
+1191 (i) had the highest number of votes; and
+1192 (ii) sought election or nomination to an office completely within the board's jurisdiction.
+1194 (b) Except as provided in Part 6, Municipal Alternate Voting Methods Pilot Project, a board of
+canvassers shall declare a "tie vote" if:
+1196 (i) two or more candidates for an office receive an equal and the highest number of votes for that office;
+or
+1198 (ii) in a race for an at-large office:
+1199 (A) two or more candidates receive an equal number of votes; and
+1200 (B) a recount is necessary to determine which candidates are elected to the at-large office.
+1202 (c) A board of canvassers shall declare:
+1203 (i) "approved" those ballot propositions that:
+1204 (A) had more "yes" votes than "no" votes; and
+1205 (B) were submitted only to the voters within the board's jurisdiction; or
+1206 (ii) "rejected" those ballot propositions that:
+1207 (A) had more "no" votes than "yes" votes or an equal number of "no" votes and "yes" votes; and
+1209 (B) were submitted only to the voters within the board's jurisdiction.
+1210 (d) A board of canvassers shall:
+- 37 -
+
+HB1004S01 compared with HB1004S02
+1211 (i) certify the vote totals for candidates and for and against ballot propositions that were submitted to
+voters within and beyond the board's jurisdiction and transmit those vote totals to the lieutenant
+governor; and
+1214 (ii) if applicable, certify the results of each special district election to the special district clerk.
+1216 (2) The election officer shall submit a report to the board of canvassers that includes the following
+information:
+1218 (a) a statement of votes cast, disclosing:
+1219 [(a)] (i) the total number of votes cast in the board's jurisdiction; and
+1220 [(b)] (ii) for each office that appeared on the ballot[;] :
+1221 (A) the name of each candidate whose name appeared on the ballot; and
+1222 (B) whether the candidate is an unaffiliated candidate, a valid write-in candidate, or, if the candidate
+is affiliated with or the nominee of a registered political party, the name of the registered political
+party;
+1225 [(c)
+(i) the name of each candidate whose name appeared on the ballot; and]
+1226 [(ii) whether the candidate is an unaffiliated candidate, a write-in candidate, or, if the candidate is the
+nominee of a registered political party, the name of the registered political party;]
+1229 [(d)] (b) the title of each ballot proposition that appeared on the ballot;
+1230 [(e)] (c) the total number of votes given in the board's jurisdiction to each candidate, and for and against
+each ballot proposition;
+1232 [(f)] (d) from each voting precinct:
+1233 (i) the number of votes for each candidate;
+1234 (ii) for each race conducted by instant runoff voting under Part 6, Municipal Alternate Voting Methods
+Pilot Project, the number of valid votes cast for each candidate for each potential ballot-counting
+phase and the name of the candidate excluded in each ballot-counting phase; and
+1238 (iii) the number of votes for and against each ballot proposition;
+1239 [(g)] (e) standardized statistics, on a form provided by the lieutenant governor, disclosing, at a
+minimum:
+1241 (i) the number of active voters in the board's jurisdiction as of the Friday before election day;
+1243 (ii) the number of {provisional } ballots counted by the election officer that were:
+1244
+- 38 -
+
+HB1004S01 compared with HB1004S02
+(A) cast by voters {on the day before the day of } during the {election } early voting period under
+{Subsection 20A-3a-601(3)} Section 20A-3a-601; and
+1246 (B) cast by voters who registered to vote on election day under Section 20A-2-207;
+1247 (iii) the total number of ballots counted by the election officer;
+1248 (iv) the quotient of the number described in Subsection (2)(e)(iii) divided by the sum of the numbers
+described in Subsection (2)(e)(i) and (ii);
+1250 (v) of the number described in Subsection (2)(e)(iii):
+1251 (A) the number of provisional ballots cast at a polling place; and
+1252 (B) the number of ballots cast using a voting method described in Section 20A-3a-201;
+1254 (vi) a reconciliation of the number of ballots the election officer counted and the number of voters given
+credit for voting in the election;
+1256 (vii) if there is a difference between the numbers described in Subsection (2)(e)(vi), an explanation for
+the difference;
+1258 [(ii) of the number described in Subsection (2)(g)(i), the number of voters classified as private or
+withheld under Section 20A-2-104;]
+1260 [(iii) the number of ballots the election officer counted;]
+1261 [(iv) of the number described in Subsection (2)(g)(iii), the number of provisional ballots; and]
+1263 [(v)] (viii) [each of the following:]
+1264 [(A)] the number of provisional ballots that could not legally be counted; and
+1265 (ix) each of the following:
+1266 [(B)] (A) the number of ballots, other than provisional ballots, that [the election officer] were rejected
+because the ballots could not legally be cured;[ and]
+1268 [(C)] (B) the number of ballots, other than provisional ballots, that were rejected, could have been cured
+by the voter, but were not cured;
+1270 (C) the number of uncounted ballots received after the deadline described in Subsection 20A-3a-204(3);
+and
+1272 (D) the percentage of ballots that were returned as undeliverable;
+1273 [(h) a final ballot reconciliation report;]
+1274 (f) subject to Subsection (3), a cast vote record report that contains only the following information from
+the election results database:
+1276 (i) for the jurisdiction administering the election:
+- 39 -
+
+HB1004S01 compared with HB1004S02
+1277 (A) the title of each ballot proposition appearing on the ballots;
+1278 (B) a description of each race for federal office, statewide office, state legislative office, state school
+board office, county office, local school board office, or municipal office appearing on the ballots;
+and
+1281 (C) the name of each candidate for an office described in Subsection (2)(f)(i)(B);
+1282 (ii) the numeric identifier described in Subsection 20A-5-802.5(2)(b);
+1283 (iii) the vote cast by a voter for:
+1284 (A) a candidate for an office described in Subsection (2)(f)(i)(B);
+1285 (B) a valid write-in candidate; and
+1286 (C) each ballot proposition;
+1287 (iv) if a voter's vote was not counted, an indication that the vote was not counted because:
+1289 (A) the voter cast a vote for more than one candidate for a single office; or
+1290 (B) the voter made more than one selection for a single ballot proposition;
+1291 (v) if a voter was eligible to cast a vote, but did not cast a vote, an indication that the voter did not cast a
+vote; and
+1293 (vi) if a ballot proposition or an office described in Subsection (2)(f)(i)(B) did not appear on the voter's
+ballot:
+1295 (A) an indication that the voter was ineligible to cast a vote for the ballot proposition or office; or
+1297 (B) a blank field or space in the portion of the report representing the ballot proposition or office;
+1299 [(i)] (g) other information required by law to be provided to the board of canvassers; and
+1300 [(j)] (h) a statement certifying that the information contained in the report is accurate.
+1301 (3) The cast vote record report described in Subsection (2)(f) may not include:
+1302 (a) any special district office or special district ballot proposition appearing on a ballot in the
+jurisdiction administering the election;
+1304 (b) the vote cast by a voter for a special district office or special district ballot proposition;
+1306 (c) the voter precinct number associated with a ballot; or
+1307 (d) information that directly identifies the voter who cast the ballot.
+1308 (4) For an election in which the election officer does not use automatic tabulating equipment, the
+election officer shall:
+1310 (a) review the votes cast on each ballot that is counted;
+1311
+- 40 -
+
+HB1004S01 compared with HB1004S02
+(b) manually compile the information described in Subsection (2)(f) in a file format described in
+Subsection (8)(c);
+1313 (c) ensure that the file does not contain the information described in Subsection (3); and
+1314 (d) include a copy of the file in the board of canvassers' report.
+1315 [(3)] (5) The election officer and the board of canvassers shall:
+1316 (a) review the report to ensure that the report is correct; and
+1317 (b) sign the report.
+1318 [(4)] (6) The election officer shall:
+1319 (a) record or file the certified report in a book kept for that purpose;
+1320 (b) prepare and transmit a certificate of nomination or election under the officer's seal to each
+nominated or elected candidate;
+1322 (c) publish a copy of the certified report in accordance with Subsection [(5)] (7); and
+1323 (d) file a copy of the certified report with the lieutenant governor.
+1324 [(5)] (7) [Except as provided in Subsection (6), the election officer shall, no later than three business
+days after the day on which the board of canvassers declares the election results, publicize the
+certified report described in Subsection (2) for the board's jurisdiction, as a class A notice under
+Section 63G-30-102, for at least seven calendar days.] Subject to Subsection (8), an election officer
+shall, no later than three business days after the day on which the board of canvassers declares the
+election results, publish a notice of the certified report described in Subsection (2) as a class A
+notice under Section 63G-30-102.
+1332 [(6)] (8)
+[(a) Instead of including a copy of the entire certified report, a notice required under Subsection (5) may
+contain a statement that] The class A notice described in Subsection (7) shall:
+1335 (a) include the following statement: "The Board of Canvassers for [indicate name of jurisdiction] has
+prepared a report of the election results for the [indicate type and date of election].";
+1338 [(i) includes the following: "The Board of Canvassers for [indicate name of jurisdiction] has prepared a
+report of the election results for the [indicate type and date of election]."; and]
+1341 [(ii)] (b) [specifies] specify the following sources where an individual may view or obtain a copy of the
+entire certified report:
+1343 [(A) if the board's jurisdiction has a website, the jurisdiction's website;]
+1344 [(B) the physical address for the board's jurisdiction; and]
+- 41 -
+
+HB1004S01 compared with HB1004S02
+1345 [(C) a mailing address and telephone number.]
+1346 (i) the Utah Public Notice Website;
+1347 (ii) if the election officer is required to publish the notice on the board's jurisdiction's website under
+Subsection 63G-30-102(1)(b), the jurisdiction's website;
+1349 (iii) the physical address for the board's jurisdiction; and
+1350 (iv) a mailing address and telephone number; and
+1351 (c) subject to Subsection (9), for the website posting described in Subsections 63G-30-102(1)(a) and
+(b), include a copy of the certified report in the following file formats:
+1354 (i) except for the cast vote record report described in Subsection (2)(f), a PDF or similar file; and
+1356 (ii) for the cast vote record report described in Subsection (2)(f), one or more spreadsheets, Comma
+Separated Values files, or another common type of delimited or fixed-width files.
+1359 (9) An election officer may post the information required to be included in the cast vote record report
+described in Subsection (2)(f) as a text-based file that represents structured information through key
+value pairs and ordered collections of data in lieu of including that information in a file described in
+Subsection (8)(c)(ii) if:
+1363 (a) the race for elective office was conducted using instant runoff voting under Chapter 4, Part 6,
+Municipal Alternate Voting Methods Pilot Project; and
+1365 (b) the tabulating equipment does not produce a file described in Subsection (8)(c)(ii) that accurately
+records all the preferences cast by a voter on the voter's ballot.
+1367 (10) An election officer shall publish the class A notice described in Subsection (7) for the following
+time periods:
+1369 (a) in relation to posting the notice on the Utah Public Notice Website under Subsection 63G-30-102(1)
+(a), indefinitely;
+1371 (b) in relation to posting the notice on the election officer's jurisdiction's website under Subsection
+63G-30-102(1)(b), for at least 180 calendar days after the day of the deadline described in
+Subsection (7); and
+1374 (c) in relation to posting the notice in a physical location under Subsection 63G-30-102(1)(c), for at
+least seven calendar days after the day of the deadline described in Subsection (7).
+1377 [(b)] (11) An election officer:
+1378 [(i)] (a) shall ensure that an individual may obtain [a digital copy of the certified report as a PDF file] a
+copy of the certified report in a file format described in:
+- 42 -
+
+HB1004S01 compared with HB1004S02
+1380 (i) Subsection (8)(c); and
+1381 (ii) if applicable, Subsection (9); and
+1382 [(ii)] (b) may make the certified report available in any [machine readable] computer-readable format
+that the election officer determines is helpful to members of the public.
+1385 [(7)] (12) When there has been a regular general or a statewide special election for statewide officers,
+for officers that appear on the ballot in more than one county, or for a statewide or two or more
+county ballot proposition, each board of canvassers shall, immediately upon adjournment of the
+board, transmit to the lieutenant governor a report detailing the number of votes for each candidate
+and the number of votes for and against each ballot proposition.
+1391 [(8)] (13) In each county election, municipal election, school election, special district election, and local
+special election, the election officer shall transmit the reports to the lieutenant governor within 14
+calendar days after the date of the election.
+1394 [(9)] (14) In a regular primary election and in a presidential primary election, the board of canvassers
+shall, immediately upon adjournment of the board, transmit to the lieutenant governor:
+1397 (a) the county totals for multi-county races; and
+1398 (b) a complete tabulation showing voting totals for all primary races, precinct by precinct.
+1398 Section 12. Section 20A-4-401 is amended to read:
+1399 20A-4-401. Recounts -- Procedure.
+1402 (1) This section does not apply to a race conducted by instant runoff voting under [Chapter 4, ]Part 6,
+Municipal Alternate Voting Methods Pilot Project.
+1404 (2) The election officer shall conduct a recount of votes cast in a race if:
+1405 (a) two or more candidates for an office receive an equal and the highest number of votes for that office;
+or
+1407 (b) in a race for an at-large office, two or more candidates receive an equal number of votes and at least
+one of the candidates must be eliminated to determine which candidates are elected.
+1410 (3)
+(a) Except as provided in Subsection (2) or (3)(b), for a race between candidates, if the difference
+between the number of votes cast for a winning candidate in the race and a losing candidate in the
+race is equal to or less than .25% of the total number of votes cast for all candidates in the race, the
+losing candidate may file a request for a recount in accordance with Subsection (4).
+1415
+- 43 -
+
+HB1004S01 compared with HB1004S02
+(b) Except as provided in Subsection (2), for a race between candidates where the total of all votes cast
+in the race is 400 or less, if the difference between the number of votes cast for a winning candidate
+in the race and a losing candidate in the race is one vote, the losing candidate may file a request for a
+recount in accordance with Subsection (4).
+1420 (4) A losing candidate who files a request for a recount under Subsection (3)(a) or (b) shall file the
+request:
+1422 (a) for a municipal primary election, with the municipal clerk, no later than 5 p.m. on the first business
+day that is at least three calendar days after the day on which the canvass is completed; or
+1425 (b) for all other elections, no later than 5 p.m. on the first business day that is at least three calendar
+days after the day on which the canvass is completed, with:
+1427 (i) the municipal clerk, if the election is a municipal general election;
+1428 (ii) the special district clerk, if the election is a special district election;
+1429 (iii) the county clerk, for a race voted on entirely within a single county; or
+1430 (iv) the lieutenant governor, for a statewide race or multi-county race.
+1431 (5)
+(a) The election officer shall conduct the recount:
+1432 (i) for a race described in Subsection (2), no later than 10 calendar days after the day on which the
+board of canvassers certifies the vote totals; or
+1434 (ii) for a race described in Subsection (3), no later than seven calendar days after the day on which
+the losing candidate requests the recount.
+1436 (b) In conducting the recount, the election officer shall:
+1437 (i) supervise the recount;
+1438 (ii) recount all ballots cast in the race;
+1439 (iii) reexamine all uncounted ballots to ensure compliance with Chapter 3a, Part 4, Disposition of
+Ballots; and
+1441 (iv)
+(A) for a race between candidates for a single office, declare elected the candidate who receives the
+highest number of votes on the recount;
+1443 (B) for a race for an at-large office, declare elected the candidate who receives the highest number of
+votes on the recount, until all offices are filled by the candidates who received the highest number of
+votes;
+- 44 -
+
+HB1004S01 compared with HB1004S02
+1446 (C) for a race described in Subsection (5)(b)(iv)(A) in which two or more candidates receive an equal
+and the highest number of votes, declare a tie vote; or
+1449 (D) for a race described in Subsection (5)(b)(iv)(B) in which two or more candidates receive an equal
+number of votes, declare a tie vote if the selection of the winning candidate by lot under Section
+20A-1-304 is necessary to determine which candidate is elected to the at-large office.
+1453 (6) The cost of a recount under Subsection (5) shall be paid by:
+1454 (a) for a statewide race or multi-county race, the state; or
+1455 (b) for all other races:
+1456 (i) the political subdivision that conducts the election; or
+1457 (ii) the political subdivision that enters into a contract or interlocal agreement under Title 11, Chapter
+13, Interlocal Cooperation Act, with a provider election officer to conduct the election.
+1460 (7)
+(a) Except as provided in Subsection (7)(b), for a ballot proposition or a bond proposition, if the
+proposition passes or fails by a margin that is equal to or less than .25% of the total votes cast for
+or against the proposition, any 10 voters who voted in the election where the proposition was on the
+ballot may file a request for a recount no later than 5 p.m. on the first business day that is at least
+seven calendar days after the day of the canvass with the person described in Subsection (8).
+1466 (b) For a ballot proposition or a bond proposition where the total of all votes cast for or against the
+proposition is 400 or less, if the difference between the number of votes cast for the proposition and
+the number of votes cast against the proposition is one vote, any 10 voters who voted in the election
+where the proposition was on the ballot may file a request for a recount no later than 5 p.m. on the
+first business day that is at least seven calendar days after the day of the canvass with the person
+described in Subsection (8).
+1473 (8) The 10 voters who file a request for a recount under Subsection (7)(a) or (b) shall file the request
+with:
+1475 (a) the municipal clerk, if the election is a municipal election;
+1476 (b) the special district clerk, if the election is a special district election;
+1477 (c) the county clerk, for a proposition voted on entirely within a single county; or
+1478 (d) the lieutenant governor, for a statewide proposition or multi-county proposition.
+1479 (9)
+(a) In conducting the recount, the election officer shall:
+- 45 -
+
+HB1004S01 compared with HB1004S02
+1480 (i) supervise the recount;
+1481 (ii) recount all ballots cast for the ballot proposition or bond proposition;
+1482 (iii) reexamine all uncounted ballots to ensure compliance with Chapter 3a, Part 4, Disposition of
+Ballots; and
+1484 (iv) declare the ballot proposition or bond proposition to have "passed" or "failed" based upon the
+results of the recount.
+1486 (b) Proponents and opponents of the ballot proposition or bond proposition may designate
+representatives to witness the recount.
+1488 (10) The voters requesting a recount under Subsection (7)(a) or (b) shall pay the costs of the recount.
+1490 (11)
+(a) Upon completing a recount described in Subsection (5) or (9), the election officer shall immediately
+convene the board of canvassers.
+1492 (b) The board of canvassers shall:
+1493 (i) canvass the election returns for the race or proposition that was the subject of the recount; and
+1495 (ii) with the assistance of the election officer, prepare and sign the report required by Section
+20A-4-304 or 20A-4-306.
+1497 (c) If the recount is for a statewide race, multi-county race, or a statewide proposition, the board of
+county canvassers shall prepare and transmit a separate report to the lieutenant governor as required
+by Subsection [20A-4-304(7)] 20A-4-304(12).
+1500 (d) The canvassers' report prepared as provided in this Subsection (11) is the official result of the race
+or proposition that is the subject of the recount.
+1500 Section 13. Section 20A-5-403.5 is amended to read:
+1501 20A-5-403.5. Ballot drop boxes -- Notice.
+1504 (1)
+[(a)] An election officer:
+1505 [(i)] (a) shall designate at least one ballot drop box in each municipality and reservation located in
+the jurisdiction to which the election relates;
+1507 [(ii)] (b) may designate additional ballot drop boxes for the election officer's jurisdiction;
+1508 [(iii)] (c) shall clearly mark each ballot drop box as an official ballot drop box for the election
+officer's jurisdiction;
+1510
+- 46 -
+
+HB1004S01 compared with HB1004S02
+[(iv)] (d) shall provide 24-hour recorded video surveillance, without audio, of each unattended
+ballot drop box;
+1512 [(v)] (e) shall post a sign on or near each unattended ballot drop box indicating that the ballot drop
+box is under 24-hour video surveillance; and
+1514 [(vi)] (f) shall ensure that a camera, a video, or a recording of a video described in Subsection [(1)
+(a)(iv)] (1)(d) may only be accessed by:
+1516 [(A)] (i) [by ]the election officer;
+1517 [(B)] (ii) [by ]a custodian of the camera, video, or recording;
+1518 [(C)] (iii) [by ]the lieutenant governor;
+1519 [(D)] (iv) [by ]the legislative auditor general{ or the state auditor}, when performing an audit;[ or]
+1521 [(E)] (v) [by, or pursuant to an order of, ]a court of competent jurisdiction[.] , by or pursuant to an order
+of the court;
+1523 (vi) a registered voter who claims to have cast a ballot at an unattended ballot drop box, if the election
+officer informs the voter that the election officer never received the voter's ballot; or
+1526 (vii) subject to Subsection (2)(b), and except as provided in Subsection (2)(c):
+1527 (A) a candidate for an office that appears on a ballot, or an individual representing the candidate's
+campaign;
+1529 (B) for a federal, statewide, or multicounty race, the chair of the state political party whose member is a
+candidate described in Subsection (1)(f)(vii)(A);
+1531 (C) for a race where the officeholder is selected by voters entirely within one county, the chair of the
+county political party whose member is a candidate described in Subsection (1)(f)(vii)(A); or
+1534 (D) the designee of a political party chair described in Subsection (1)(f)(vii)(B) or (C).
+1536 [(b)] (2)
+(a) An individual may not view a video, or a recording of a video, described in Subsection [(1)(a)
+(iv)] (1)(d), unless the individual:
+1538 (i) is an individual described in Subsection [(1)(a)(vi)] (1)(f); and
+1539 (ii) views the video to the extent necessary to:
+1540 (A) ensure compliance with Subsection [(1)(a)(iv), (1)(a)(vi), or (1)(c)] (1)(d), (1)(f), or (3); or
+1542 (B) investigate a concern relating to ballots or the ballot box.
+1543
+- 47 -
+
+HB1004S01 compared with HB1004S02
+(b) If an individual described in Subsection (1)(f)(vii) seeks to view a video recording described in
+Subsection (1)(d), the election officer may require the individual to view the video recording at the
+election officer's office during regular business hours.
+1546 (c) An individual described in Subsection (1)(f)(vii) may not view a video recording described in
+Subsection (1)(d) after the time period for contesting the election to which the video recording
+relates ends.
+1549 [(c)] (3) The election officer, or the custodian of the recording[,] :
+1550 (a) shall keep a recording described in Subsection [(1)(a)(iv) until] (1)(d) until at least the later of:
+1552 (i) the [end of the] last day of the calendar year in which the election was held; or
+1553 (ii) if the election is contested, when the contest is resolved[.] ; and
+1554 (b) may keep the video recording described in Subsection (1)(d) indefinitely.
+1555 [(2)] (4) Except as provided in Section 20A-1-308 or Subsection [(5)] (7), the election officer shall, at
+least 28 calendar days before the date of the election, provide notice of the location of each ballot
+drop box designated under Subsection (1), by publishing notice for the jurisdiction holding the
+election, as a class A notice under Section 63G-30-102, for at least 28 calendar days before the day
+of the election.
+1560 [(3)] (5) Instead of including the location of ballot drop boxes, a notice required under Subsection
+[(2)] (4) may specify the following sources where a voter may view or obtain a copy of all ballot
+drop box locations:
+1563 (a) the jurisdiction's website;
+1564 (b) the physical address of the jurisdiction's offices; and
+1565 (c) a mailing address and telephone number.
+1566 [(4)] (6) The election officer shall include in the notice described in Subsection [(2)] (4):
+1567 (a) the address of the Statewide Electronic Voter Information Website and, if available, the address of
+the election officer's website, with a statement indicating that the election officer will post on the
+website the location of each ballot drop box, including any changes to the location of a ballot drop
+box and the location of additional ballot drop boxes; and
+1572 (b) a phone number that a voter may call to obtain information regarding the location of a ballot drop
+box.
+1574 [(5)] (7)
+- 48 -
+
+HB1004S01 compared with HB1004S02
+(a) Except as provided in Section 20A-1-308, the election officer may, after the deadline described in
+Subsection [(2)] (4):
+1576 (i) if necessary, change the location of a ballot drop box; or
+1577 (ii) if the election officer determines that the number of ballot drop boxes is insufficient due to the
+number of registered voters who are voting, designate additional ballot drop boxes.
+1580 (b) Except as provided in Section 20A-1-308, if an election officer changes the location of a ballot
+box or designates an additional ballot drop box location, the election officer shall, as soon as is
+reasonably possible, give notice of the changed ballot drop box location or the additional ballot drop
+box location:
+1584 (i) to the lieutenant governor, for posting on the Statewide Voter Information Website;
+1586 (ii) by posting the information on the website of the election officer, if available; and
+1587 (iii) by posting notice:
+1588 (A) for a change in the location of a ballot drop box, at the new location and, if possible, the old
+location; and
+1590 (B) for an additional ballot drop box location, at the additional ballot drop box location.
+1592 [(6)] (8) An election officer may, at any time, authorize two or more poll workers to remove a ballot
+drop box from a location, or to remove ballots from a ballot drop box for processing.
+1595 [(7)] (9)
+(a) At least two poll workers must be present when a poll worker collects ballots from a ballot drop box
+and delivers the ballots to the location where the ballots will be opened and counted.
+1598 (b) An election officer shall ensure that the chain of custody of ballots placed in a ballot box are
+recorded and tracked from the time the ballots are removed from the ballot box until the ballots are
+delivered to the location where the ballots will be opened and counted.
+1599 Section 14. Section 14 is enacted to read:
+1600 20A-5-802.5. Election results database requirements.
+1605 (1) The lieutenant governor shall ensure that all voting equipment used in this state has the capability of
+generating an election results database.
+1607 (2) For each ballot that is counted in an election, the election results database shall contain:
+1608 (a) the vote cast by a voter for each ballot proposition or race for elective office appearing on the voter's
+ballot;
+1610 (b) a numeric identifier that is associated with a ballot within the tabulation system; and
+- 49 -
+
+HB1004S01 compared with HB1004S02
+1611 (c)
+(i) a unique identifying code or number for the batch in which a ballot was tabulated, if the ballot was
+tabulated as part of a batch; or
+1613 (ii) a sequence number, if the ballot was not tabulated as part of a batch.
+1614 (3) For each ballot that is counted in an election, the election results database shall contain the
+following data if the data is generated by the voting equipment:
+1616 (a) a description of the style of ballot;
+1617 (b) a voting precinct number or other geographic indicator;
+1618 (c) an identifier for the scanner or tabulating device that produced the digital interpretation of the ballot;
+1620 (d) the registered political party associated with a primary election ballot;
+1621 (e) an image of the entire ballot or the write-in portion of the ballot;
+1622 (f) an indication of how the scanner or tabulating device interpreted the marks made by the voter who
+cast the ballot;
+1624 (g) information about any changes made to the election results database for a ballot that was adjudicated
+under Section 20A-4-105, including:
+1626 (i) the identity of the counting judges who adjudicated the ballot; and
+1627 (ii) the time and date of the changes made to the election results database by the counting judges; and
+1629 (h) other information produced by the tabulating device as part of the tabulating device's output.
+1631 (4) An election officer shall create a physical or electronic log of any information described in
+Subsection (3)(g) that the voting equipment is unable to generate.
+1633 (5) Following an election but before the official canvass, an election officer shall prepare a final
+election results database created during:
+1635 (a) the tabulation of ballots; and
+1636 (b) the adjudication of a ballot under Section 20A-4-105.
+1634 Section 15. Section 20A-5-905 is amended to read:
+1635 20A-5-905. Software validation -- Database security.
+1640 (1) Before November 2022, the director of elections within the Office of the Lieutenant Governor
+shall make rules, in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act,
+establishing software validation procedures that an election officer is required to comply with to
+verify that voting system files have not been tampered with.
+1645
+- 50 -
+
+HB1004S01 compared with HB1004S02
+(2) The lieutenant governor and each county clerk shall ensure that a record is made, and stored [for
+at least 22 months] in accordance with Subsection 20A-4-202(3), of each time a voter database is
+accessed by a person, including:
+1648 (a) the name of the person accessing the voter database;
+1649 (b) the date and time of the access; and
+1650 (c) any changes made to the voter database.
+1648 Section 16. Section 67-1a-2 is amended to read:
+1649 67-1a-2. Duties enumerated.
+1653 (1) The lieutenant governor shall:
+1654 (a) perform duties delegated by the governor, including assignments to serve in any of the following
+capacities:
+1656 (i) as the head of any one department, if so qualified, with the advice and consent of the Senate, and,
+upon appointment at the pleasure of the governor and without additional compensation;
+1659 (ii) as the chairperson of any cabinet group organized by the governor or authorized by law for the
+purpose of advising the governor or coordinating intergovernmental or interdepartmental policies or
+programs;
+1662 (iii) as liaison between the governor and the state Legislature to coordinate and facilitate the governor's
+programs and budget requests;
+1664 (iv) as liaison between the governor and other officials of local, state, federal, and international
+governments or any other political entities to coordinate, facilitate, and protect the interests of the
+state;
+1667 (v) as personal advisor to the governor, including advice on policies, programs, administrative and
+personnel matters, and fiscal or budgetary matters; and
+1669 (vi) as chairperson or member of any temporary or permanent boards, councils, commissions,
+committees, task forces, or other group appointed by the governor;
+1671 (b) serve on all boards and commissions in lieu of the governor, whenever so designated by the
+governor;
+1673 (c) serve as the chief election officer of the state as required by Subsection (2);
+1674 (d) keep custody of the Great Seal of the State of Utah;
+1675 (e) keep a register of, and attest, the official acts of the governor;
+1676
+- 51 -
+
+HB1004S01 compared with HB1004S02
+(f) affix the Great Seal, with an attestation, to all official documents and instruments to which the
+official signature of the governor is required; and
+1678 (g) furnish a certified copy of all or any part of any law, record, or other instrument filed, deposited, or
+recorded in the office of the lieutenant governor to any person who requests it and pays the fee.
+1681 (2)
+(a) As the chief election officer, the lieutenant governor shall:
+1682 (i) exercise oversight, and general supervisory authority, over all elections;
+1683 (ii) exercise direct authority over the conduct of elections for federal, state, and multicounty officers
+and statewide or multicounty ballot propositions and any recounts involving those races;
+1686 (iii) establish uniformity in the election ballot;
+1687 (iv)
+(A) prepare election information for the public as required by law and as determined appropriate by the
+lieutenant governor; and
+1689 (B) make the information described in Subsection (2)(a)(iv)(A) available to the public and to news
+media, on the Internet, and in other forms as required by law and as determined appropriate by the
+lieutenant governor;
+1692 (v) receive and answer election questions and maintain an election file on opinions received from
+the attorney general;
+1694 (vi) maintain a current list of registered political parties as defined in Section 20A-8-101;
+1696 (vii) maintain election returns and statistics;
+1697 (viii) certify to the governor the names of individuals nominated to run for, or elected to, office;
+1699 (ix) ensure that all voting equipment purchased by the state complies with the requirements of
+Sections 20A-5-302, 20A-5-802, 20A-5-802.5, and 20A-5-803;
+1701 (x) during a declared emergency, to the extent that the lieutenant governor determines it warranted,
+designate, as provided in Section 20A-1-308, a different method, time, or location relating to:
+1704 (A) voting on election day;
+1705 (B) early voting;
+1706 (C) the transmittal or voting of an absentee ballot or military-overseas ballot;
+1707 (D) the counting of an absentee ballot or military-overseas ballot; or
+1708 (E) the canvassing of election returns; and
+1709
+- 52 -
+
+HB1004S01 compared with HB1004S02
+(xi) exercise all other election authority, and perform other election duties, as provided in Title
+20A, Election Code.
+1711 (b) As chief election officer, the lieutenant governor:
+1712 (i) shall oversee all elections, and functions relating to elections, in the state;
+1713 (ii) shall, in accordance with Section 20A-1-105, take action to enforce compliance by an election
+officer with legal requirements relating to elections; and
+1715 (iii) may not assume the responsibilities assigned to the county clerks, city recorders, town clerks, or
+other local election officials by Title 20A, Election Code.
+1717 (3)
+(a) The lieutenant governor shall:
+1718 (i) determine a new municipality's classification under Section 10-2-301 upon the city's
+incorporation under Title 10, Chapter 2a, Part 2, Incorporation of a Municipality, based on the
+municipality's population using the population estimate from the Utah Population Committee;
+and
+1722 (ii)
+(A) prepare a certificate indicating the class in which the new municipality belongs based on the
+municipality's population; and
+1724 (B) within 10 days after preparing the certificate, deliver a copy of the certificate to the municipality's
+legislative body.
+1726 (b) The lieutenant governor shall:
+1727 (i) determine the classification under Section 10-2-301 of a consolidated municipality upon the
+consolidation of multiple municipalities under Title 10, Chapter 2, Part 6, Consolidation of
+Municipalities, using population information for each municipality from:
+1731 (A) the estimate of the Utah Population Committee created in Section 63C-20-103; or
+1733 (B) if the Utah Population Committee estimate is not available, the census or census estimate of the
+United States Bureau of the Census; and
+1735 (ii)
+(A) prepare a certificate indicating the class in which the consolidated municipality belongs based on
+the municipality's population; and
+1737 (B) within 10 days after preparing the certificate, deliver a copy of the certificate to the consolidated
+municipality's legislative body.
+- 53 -
+
+HB1004S01 compared with HB1004S02
+1739 (c) The lieutenant governor shall monitor the population of each municipality using population
+information from:
+1741 (i) the estimate of the Utah Population Committee created in Section 63C-20-103; or
+1742 (ii) if the Utah Population Committee estimate is not available, the census or census estimate of the
+United States Bureau of the Census.
+1744 (d) If the applicable population figure under Subsection (3)(b) or (c) indicates that a municipality's
+population has increased beyond the population for its current class, the lieutenant governor shall:
+1747 (i) prepare a certificate indicating the class in which the municipality belongs based on the increased
+population figure; and
+1749 (ii) within 10 days after preparing the certificate, deliver a copy of the certificate to the legislative body
+of the municipality whose class has changed.
+1751 (e)
+(i) If the applicable population figure under Subsection (3)(b) or (c) indicates that a municipality's
+population has decreased below the population for its current class, the lieutenant governor shall
+send written notification of that fact to the municipality's legislative body.
+1755 (ii) Upon receipt of a petition under Subsection 10-2-302(2) from a municipality whose population has
+decreased below the population for its current class, the lieutenant governor shall:
+1758 (A) prepare a certificate indicating the class in which the municipality belongs based on the decreased
+population figure; and
+1760 (B) within 10 days after preparing the certificate, deliver a copy of the certificate to the legislative body
+of the municipality whose class has changed.
+1759 Section 17. Repealer.
+This Bill Repeals:
+1760 This bill repeals:
+1761 Section 20A-4-701, Definitions.
+1762 Section 20A-4-702, Electronic copy of election material -- Examination by county clerk
+1763 Section 20A-4-703, Electronic copy of election material -- Examination by governmental
+1764 Section 18. Effective date.
+Effective Date.
+This bill takes effect:
+1769 (1) except as provided in Subsection (2), December 6, 2025; or
+- 54 -
+
+HB1004S01 compared with HB1004S02
+1770 (2) if approved by two-thirds of all members elected to each house:
+1771 (a) upon approval by the governor;
+1772 (b) without the governor's signature, the day following the constitutional time limit of Utah
+Constitution, Article VII, Section 8; or
+1774 (c) in the case of a veto, the date of veto override.
+1772 Section 19. Retrospective Operation.
+Retrospective operation.
+The repeal of Sections 20A-4-701, 20A-4-702, and 20A-4-703 have retrospective
+operation to August 1, 2025.
+10-6-25 11:55 AM
+- 55 -

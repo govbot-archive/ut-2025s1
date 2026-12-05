@@ -1,0 +1,409 @@
+{
+  "id": "ocd-jurisdiction/country:us/state:ut/government",
+  "name": "Utah",
+  "url": "http://le.utah.gov/",
+  "division_id": "ocd-division/country:us/state:ut",
+  "classification": "state",
+  "legislative_sessions": [
+    {
+      "_scraped_name": "2011 General Session",
+      "classification": "primary",
+      "identifier": "2011",
+      "name": "2011 Regular Session",
+      "start_date": "2011-01-24",
+      "end_date": "2011-03-10"
+    },
+    {
+      "_scraped_name": "2011 First Special Session",
+      "classification": "special",
+      "identifier": "2011S1",
+      "name": "2011, First Special Session",
+      "start_date": "2011-03-25",
+      "end_date": "2011-03-25"
+    },
+    {
+      "_scraped_name": "2011 Second Special Session",
+      "classification": "special",
+      "identifier": "2011S2",
+      "name": "2011, Second Special Session",
+      "start_date": "2011-07-20",
+      "end_date": "2011-07-20"
+    },
+    {
+      "_scraped_name": "2011 Third Special Session",
+      "classification": "special",
+      "identifier": "2011S3",
+      "name": "2011, Third Special Session",
+      "start_date": "2011-10-03",
+      "end_date": "2011-10-17"
+    },
+    {
+      "_scraped_name": "2012 General Session",
+      "classification": "primary",
+      "identifier": "2012",
+      "name": "2012 General Session",
+      "start_date": "2012-01-23",
+      "end_date": "2012-03-08"
+    },
+    {
+      "_scraped_name": "2012 Fourth Special Session",
+      "classification": "special",
+      "identifier": "2012S4",
+      "name": "2012, Fourth Special Session",
+      "start_date": "2012-06-20",
+      "end_date": "2012-06-20"
+    },
+    {
+      "_scraped_name": "2013 General Session",
+      "classification": "primary",
+      "identifier": "2013",
+      "name": "2013 General Session",
+      "start_date": "2013-01-28",
+      "end_date": "2013-03-14"
+    },
+    {
+      "_scraped_name": "2013 House Session",
+      "classification": "special",
+      "identifier": "2013h1",
+      "name": "2013 House Session",
+      "start_date": "2013-07-03",
+      "end_date": "2013-07-03"
+    },
+    {
+      "_scraped_name": "2013 First Special Session",
+      "classification": "special",
+      "identifier": "2013s1",
+      "name": "2013 First Special Session",
+      "start_date": "2013-07-17",
+      "end_date": "2013-07-17"
+    },
+    {
+      "_scraped_name": "2013 Second Special Session",
+      "classification": "special",
+      "identifier": "2013s2",
+      "name": "2013 Second Special Session",
+      "start_date": "2013-10-16",
+      "end_date": "2013-10-16"
+    },
+    {
+      "_scraped_name": "2014 General Session",
+      "classification": "primary",
+      "identifier": "2014",
+      "name": "2014 General Session",
+      "start_date": "2014-01-27",
+      "end_date": "2014-03-13"
+    },
+    {
+      "_scraped_name": "2015 General Session",
+      "classification": "primary",
+      "identifier": "2015",
+      "name": "2015 General Session",
+      "start_date": "2015-01-26",
+      "end_date": "2015-03-12"
+    },
+    {
+      "_scraped_name": "2015 First Special Session",
+      "classification": "special",
+      "identifier": "2015s1",
+      "name": "2015 First Special Session",
+      "start_date": "2015-08-19",
+      "end_date": "2015-08-19"
+    },
+    {
+      "_scraped_name": "2016 General Session",
+      "classification": "primary",
+      "identifier": "2016",
+      "name": "2016 General Session",
+      "start_date": "2016-01-25",
+      "end_date": "2016-03-10"
+    },
+    {
+      "_scraped_name": "2016 Second Special Session",
+      "classification": "special",
+      "identifier": "2016S2",
+      "name": "2016 Second Special Session",
+      "start_date": "2016-05-18",
+      "end_date": "2016-05-18"
+    },
+    {
+      "_scraped_name": "2016 Third Special Session",
+      "classification": "special",
+      "identifier": "2016S3",
+      "name": "2016 Third Special Session",
+      "start_date": "2016-07-13",
+      "end_date": "2016-07-13"
+    },
+    {
+      "_scraped_name": "2016 Fourth Special Session",
+      "classification": "special",
+      "identifier": "2016S4",
+      "name": "2016 Fourth Special Session",
+      "start_date": "2016-11-16",
+      "end_date": "2016-11-16"
+    },
+    {
+      "_scraped_name": "2017 General Session",
+      "classification": "primary",
+      "identifier": "2017",
+      "name": "2017 General Session",
+      "start_date": "2017-01-23",
+      "end_date": "2017-03-09"
+    },
+    {
+      "_scraped_name": "2017 First Special Session",
+      "classification": "special",
+      "identifier": "2017S1",
+      "name": "2017 First Special Session",
+      "start_date": "2017-09-20",
+      "end_date": "2017-09-20"
+    },
+    {
+      "_scraped_name": "2018 General Session",
+      "classification": "primary",
+      "identifier": "2018",
+      "name": "2018 General Session",
+      "start_date": "2018-01-22",
+      "end_date": "2018-03-08"
+    },
+    {
+      "_scraped_name": "2018 Second Special Session",
+      "classification": "special",
+      "identifier": "2018S2",
+      "name": "2018 Second Special Session",
+      "start_date": "2018-07-18",
+      "end_date": "2018-07-18"
+    },
+    {
+      "_scraped_name": "2018 Third Special Session",
+      "classification": "special",
+      "identifier": "2018S3",
+      "name": "2018 Third Special Session",
+      "start_date": "2018-12-03",
+      "end_date": "2018-12-03"
+    },
+    {
+      "_scraped_name": "2019 General Session",
+      "classification": "primary",
+      "identifier": "2019",
+      "name": "2019 General Session",
+      "start_date": "2019-01-28",
+      "end_date": "2019-03-14"
+    },
+    {
+      "_scraped_name": "2019 First Special Session",
+      "classification": "special",
+      "identifier": "2019S1",
+      "name": "2019 First Special Session",
+      "start_date": "2019-09-16",
+      "end_date": "2019-09-16"
+    },
+    {
+      "_scraped_name": "2019 Second Special Session",
+      "classification": "special",
+      "identifier": "2019S2",
+      "name": "2019 Second Special Session",
+      "start_date": "2019-12-11",
+      "end_date": "2019-12-12"
+    },
+    {
+      "_scraped_name": "2020 General Session",
+      "classification": "primary",
+      "identifier": "2020",
+      "name": "2020 General Session",
+      "start_date": "2020-01-27",
+      "end_date": "2020-03-12"
+    },
+    {
+      "_scraped_name": "2020 Third Special Session",
+      "classification": "special",
+      "identifier": "2020S3",
+      "name": "2020 Third Special Session",
+      "start_date": "2020-04-16",
+      "end_date": "2020-04-23"
+    },
+    {
+      "_scraped_name": "2020 Fourth Special Session",
+      "classification": "special",
+      "identifier": "2020S4",
+      "name": "2020 Fourth Special Session",
+      "start_date": "2020-04-23",
+      "end_date": "2020-04-23"
+    },
+    {
+      "_scraped_name": "2020 Fifth Special Session",
+      "classification": "special",
+      "identifier": "2020S5",
+      "name": "2020 Fifth Special Session",
+      "start_date": "2020-06-18",
+      "end_date": "2020-06-18"
+    },
+    {
+      "_scraped_name": "2020 Sixth Special Session",
+      "classification": "special",
+      "identifier": "2020S6",
+      "name": "2020 Sixth Special Session",
+      "start_date": "2020-08-20",
+      "end_date": "2020-08-20"
+    },
+    {
+      "_scraped_name": "2021 General Session",
+      "classification": "primary",
+      "identifier": "2021",
+      "name": "2021 General Session",
+      "start_date": "2021-01-19",
+      "end_date": "2021-03-05"
+    },
+    {
+      "_scraped_name": "2021 First Special Session",
+      "classification": "special",
+      "identifier": "2021S1",
+      "name": "2021 First Special Session",
+      "start_date": "2021-05-19",
+      "end_date": "2020-05-19"
+    },
+    {
+      "_scraped_name": "2021 First House Extraordinary Session",
+      "classification": "special",
+      "identifier": "2021S1H",
+      "name": "2021 First House Extraordinary Session",
+      "start_date": "2021-05-19",
+      "end_date": "2021-05-19"
+    },
+    {
+      "_scraped_name": "2021 First Senate Extraordinary Session",
+      "classification": "special",
+      "identifier": "2021S1S",
+      "name": "2021 First Senate Extraordinary Session",
+      "start_date": "2021-05-19",
+      "end_date": "2021-05-19",
+      "active": false
+    },
+    {
+      "_scraped_name": "2021 Second Special Session",
+      "classification": "special",
+      "identifier": "2021S2",
+      "name": "2021 Second Special Session",
+      "start_date": "2021-11-09",
+      "end_date": "2021-11-10",
+      "active": false
+    },
+    {
+      "_scraped_name": "2022 General Session",
+      "classification": "primary",
+      "identifier": "2022",
+      "name": "2022 General Session",
+      "start_date": "2022-01-18",
+      "end_date": "2022-03-04",
+      "active": false
+    },
+    {
+      "_scraped_name": "2022 Third Special Session",
+      "classification": "special",
+      "identifier": "2022S3",
+      "name": "2022 Third Special Session",
+      "start_date": "2022-03-25",
+      "end_date": "2022-03-25",
+      "active": false
+    },
+    {
+      "_scraped_name": "2023 General Session",
+      "classification": "primary",
+      "identifier": "2023",
+      "name": "2023 General Session",
+      "start_date": "2023-01-17",
+      "end_date": "2023-03-03",
+      "active": false
+    },
+    {
+      "_scraped_name": "2023 First Special Session",
+      "classification": "special",
+      "identifier": "2023S1",
+      "name": "2023 First Special Session",
+      "start_date": "2023-05-17",
+      "end_date": "2023-05-18",
+      "active": false
+    },
+    {
+      "_scraped_name": "2023 Second Special Session",
+      "classification": "special",
+      "identifier": "2023S2",
+      "name": "2023 Second Special Session",
+      "start_date": "2023-06-14",
+      "end_date": "2023-06-15",
+      "active": false
+    },
+    {
+      "_scraped_name": "2024 General Session",
+      "classification": "primary",
+      "identifier": "2024",
+      "name": "2024 General Session",
+      "start_date": "2024-01-16",
+      "end_date": "2024-03-01",
+      "active": false
+    },
+    {
+      "_scraped_name": "2024 Third Special Session",
+      "classification": "special",
+      "identifier": "2024S3",
+      "name": "2024 Third Special Session",
+      "start_date": "2024-06-19",
+      "end_date": "2024-06-20",
+      "active": false
+    },
+    {
+      "_scraped_name": "2024 Fourth Special Session",
+      "classification": "special",
+      "identifier": "2024S4",
+      "name": "2024 Fourth Special Session",
+      "start_date": "2024-08-21",
+      "end_date": "2024-08-30",
+      "active": false
+    },
+    {
+      "_scraped_name": "2025 General Session",
+      "classification": "primary",
+      "identifier": "2025",
+      "name": "2025 General Session",
+      "start_date": "2025-01-21",
+      "end_date": "2025-03-17",
+      "active": false
+    },
+    {
+      "_scraped_name": "2025 First Special Session",
+      "classification": "special",
+      "identifier": "2025S1",
+      "name": "2025 First Special Session",
+      "start_date": "2025-10-06",
+      "end_date": "2025-10-10",
+      "active": false
+    },
+    {
+      "_scraped_name": "2025 Second Special Session",
+      "classification": "special",
+      "identifier": "2025S2",
+      "name": "2025 Second Special Session",
+      "start_date": "2025-12-09",
+      "end_date": "2025-12-12",
+      "active": true
+    },
+    {
+      "_scraped_name": "2026 General Session",
+      "classification": "primary",
+      "identifier": "2026",
+      "name": "2026 General Session",
+      "start_date": "2026-01-20",
+      "end_date": "2026-03-06",
+      "active": false
+    },
+    {
+      "_scraped_name": "2027 General Session",
+      "classification": "primary",
+      "identifier": "2027",
+      "name": "2027 General Session",
+      "start_date": "2027-01-19",
+      "end_date": "2027-03-05",
+      "active": true
+    }
+  ],
+  "extras": {}
+}

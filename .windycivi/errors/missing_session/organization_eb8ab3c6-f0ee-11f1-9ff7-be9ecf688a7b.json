@@ -1,0 +1,14 @@
+{
+  "name": "Utah State Legislature",
+  "classification": "legislature",
+  "parent_id": null,
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ut/government",
+    "name": "Utah",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ut"
+  }
+}

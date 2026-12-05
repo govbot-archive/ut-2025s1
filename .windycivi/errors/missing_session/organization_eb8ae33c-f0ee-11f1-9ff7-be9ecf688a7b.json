@@ -1,0 +1,14 @@
+{
+  "name": "House",
+  "classification": "lower",
+  "parent_id": "eb8ab3c6-f0ee-11f1-9ff7-be9ecf688a7b",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ut/government",
+    "name": "Utah",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ut"
+  }
+}
